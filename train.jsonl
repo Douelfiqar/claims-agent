@@ -1,0 +1,1000 @@
+{"text": "For a hearing aid, we give 385% of the base price.", "answer": "hearing aid:\n  percent: 385\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 316% of the base price.", "answer": "hearing aid:\n  percent: 316\n  extra: 150"}
+{"text": "hearing aid: 238% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 238\n  extra: 100"}
+{"text": "For a crown, you get 150 euros and 304% of the base price.", "answer": "crown:\n  percent: 304\n  extra: 150"}
+{"text": "For a cleaning, we give 176% of the base price.", "answer": "cleaning:\n  percent: 176\n  extra: 0"}
+{"text": "For a crown, you get 50 euros and 102% of the base price.", "answer": "crown:\n  percent: 102\n  extra: 50"}
+{"text": "crown: 50 euros + 231% of the base price", "answer": "crown:\n  percent: 231\n  extra: 50"}
+{"text": "hearing aid: 372% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 372\n  extra: 150"}
+{"text": "cleaning: 397% of the base price", "answer": "cleaning:\n  percent: 397\n  extra: 0"}
+{"text": "cleaning: 150 euros + 115% of the base price", "answer": "cleaning:\n  percent: 115\n  extra: 150"}
+{"text": "hearing aid: 290% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 290\n  extra: 150"}
+{"text": "hearing aid: 311% of the base price", "answer": "hearing aid:\n  percent: 311\n  extra: 0"}
+{"text": "hearing aid: 280% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 280\n  extra: 150"}
+{"text": "hearing aid: 50 euros + 213% of the base price", "answer": "hearing aid:\n  percent: 213\n  extra: 50"}
+{"text": "For a cleaning, we give 143% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 143\n  extra: 200"}
+{"text": "For a cleaning, we give 123% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 123\n  extra: 50"}
+{"text": "crown: 121% of the base price", "answer": "crown:\n  percent: 121\n  extra: 0"}
+{"text": "cleaning: 276% of the base price + 150 euros", "answer": "cleaning:\n  percent: 276\n  extra: 150"}
+{"text": "crown: 132% of the base price + 200 euros", "answer": "crown:\n  percent: 132\n  extra: 200"}
+{"text": "cleaning: 188% of the base price + 100 euros", "answer": "cleaning:\n  percent: 188\n  extra: 100"}
+{"text": "cleaning: 392% of the base price", "answer": "cleaning:\n  percent: 392\n  extra: 0"}
+{"text": "crown: 200 euros + 106% of the base price", "answer": "crown:\n  percent: 106\n  extra: 200"}
+{"text": "cleaning: 200 euros + 202% of the base price", "answer": "cleaning:\n  percent: 202\n  extra: 200"}
+{"text": "hearing aid: 100 euros + 237% of the base price", "answer": "hearing aid:\n  percent: 237\n  extra: 100"}
+{"text": "For a cleaning, we give 125% of the base price.", "answer": "cleaning:\n  percent: 125\n  extra: 0"}
+{"text": "hearing aid: 159% of the base price", "answer": "hearing aid:\n  percent: 159\n  extra: 0"}
+{"text": "For a hearing aid, we give 140% of the base price.", "answer": "hearing aid:\n  percent: 140\n  extra: 0"}
+{"text": "For a hearing aid, we give 297% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 297\n  extra: 200"}
+{"text": "crown: 316% of the base price + 200 euros", "answer": "crown:\n  percent: 316\n  extra: 200"}
+{"text": "For a hearing aid, you get 100 euros and 310% of the base price.", "answer": "hearing aid:\n  percent: 310\n  extra: 100"}
+{"text": "For a cleaning, you get 50 euros and 330% of the base price.", "answer": "cleaning:\n  percent: 330\n  extra: 50"}
+{"text": "For a cleaning, you get 50 euros and 291% of the base price.", "answer": "cleaning:\n  percent: 291\n  extra: 50"}
+{"text": "hearing aid: 367% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 367\n  extra: 100"}
+{"text": "For a crown, we give 145% of the base price and 100 euros more.", "answer": "crown:\n  percent: 145\n  extra: 100"}
+{"text": "cleaning: 305% of the base price + 200 euros", "answer": "cleaning:\n  percent: 305\n  extra: 200"}
+{"text": "For a cleaning, we give 199% of the base price.", "answer": "cleaning:\n  percent: 199\n  extra: 0"}
+{"text": "crown: 50 euros + 331% of the base price", "answer": "crown:\n  percent: 331\n  extra: 50"}
+{"text": "For a cleaning, you get 100 euros and 139% of the base price.", "answer": "cleaning:\n  percent: 139\n  extra: 100"}
+{"text": "crown: 352% of the base price + 150 euros", "answer": "crown:\n  percent: 352\n  extra: 150"}
+{"text": "crown: 160% of the base price", "answer": "crown:\n  percent: 160\n  extra: 0"}
+{"text": "For a crown, we give 166% of the base price.", "answer": "crown:\n  percent: 166\n  extra: 0"}
+{"text": "crown: 198% of the base price + 200 euros", "answer": "crown:\n  percent: 198\n  extra: 200"}
+{"text": "hearing aid: 50 euros + 362% of the base price", "answer": "hearing aid:\n  percent: 362\n  extra: 50"}
+{"text": "hearing aid: 100 euros + 310% of the base price", "answer": "hearing aid:\n  percent: 310\n  extra: 100"}
+{"text": "For a crown, you get 100 euros and 273% of the base price.", "answer": "crown:\n  percent: 273\n  extra: 100"}
+{"text": "For a hearing aid, we give 105% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 105\n  extra: 150"}
+{"text": "cleaning: 50 euros + 385% of the base price", "answer": "cleaning:\n  percent: 385\n  extra: 50"}
+{"text": "For a hearing aid, you get 100 euros and 279% of the base price.", "answer": "hearing aid:\n  percent: 279\n  extra: 100"}
+{"text": "For a crown, we give 356% of the base price.", "answer": "crown:\n  percent: 356\n  extra: 0"}
+{"text": "hearing aid: 211% of the base price", "answer": "hearing aid:\n  percent: 211\n  extra: 0"}
+{"text": "cleaning: 138% of the base price + 100 euros", "answer": "cleaning:\n  percent: 138\n  extra: 100"}
+{"text": "For a cleaning, we give 213% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 213\n  extra: 50"}
+{"text": "crown: 193% of the base price + 100 euros", "answer": "crown:\n  percent: 193\n  extra: 100"}
+{"text": "For a cleaning, we give 173% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 173\n  extra: 100"}
+{"text": "For a hearing aid, we give 221% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 221\n  extra: 200"}
+{"text": "hearing aid: 200 euros + 319% of the base price", "answer": "hearing aid:\n  percent: 319\n  extra: 200"}
+{"text": "For a cleaning, you get 50 euros and 314% of the base price.", "answer": "cleaning:\n  percent: 314\n  extra: 50"}
+{"text": "cleaning: 299% of the base price + 100 euros", "answer": "cleaning:\n  percent: 299\n  extra: 100"}
+{"text": "For a cleaning, you get 150 euros and 183% of the base price.", "answer": "cleaning:\n  percent: 183\n  extra: 150"}
+{"text": "For a hearing aid, we give 193% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 193\n  extra: 200"}
+{"text": "cleaning: 235% of the base price + 50 euros", "answer": "cleaning:\n  percent: 235\n  extra: 50"}
+{"text": "For a cleaning, you get 50 euros and 199% of the base price.", "answer": "cleaning:\n  percent: 199\n  extra: 50"}
+{"text": "crown: 140% of the base price + 100 euros", "answer": "crown:\n  percent: 140\n  extra: 100"}
+{"text": "cleaning: 200 euros + 351% of the base price", "answer": "cleaning:\n  percent: 351\n  extra: 200"}
+{"text": "hearing aid: 150 euros + 335% of the base price", "answer": "hearing aid:\n  percent: 335\n  extra: 150"}
+{"text": "hearing aid: 334% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 334\n  extra: 50"}
+{"text": "hearing aid: 118% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 118\n  extra: 100"}
+{"text": "For a crown, we give 292% of the base price.", "answer": "crown:\n  percent: 292\n  extra: 0"}
+{"text": "For a cleaning, you get 150 euros and 155% of the base price.", "answer": "cleaning:\n  percent: 155\n  extra: 150"}
+{"text": "For a hearing aid, you get 100 euros and 171% of the base price.", "answer": "hearing aid:\n  percent: 171\n  extra: 100"}
+{"text": "For a crown, we give 202% of the base price and 100 euros more.", "answer": "crown:\n  percent: 202\n  extra: 100"}
+{"text": "cleaning: 249% of the base price", "answer": "cleaning:\n  percent: 249\n  extra: 0"}
+{"text": "cleaning: 200 euros + 145% of the base price", "answer": "cleaning:\n  percent: 145\n  extra: 200"}
+{"text": "hearing aid: 260% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 260\n  extra: 100"}
+{"text": "crown: 100 euros + 230% of the base price", "answer": "crown:\n  percent: 230\n  extra: 100"}
+{"text": "crown: 150 euros + 172% of the base price", "answer": "crown:\n  percent: 172\n  extra: 150"}
+{"text": "For a hearing aid, you get 100 euros and 310% of the base price.", "answer": "hearing aid:\n  percent: 310\n  extra: 100"}
+{"text": "cleaning: 191% of the base price + 50 euros", "answer": "cleaning:\n  percent: 191\n  extra: 50"}
+{"text": "For a cleaning, you get 150 euros and 278% of the base price.", "answer": "cleaning:\n  percent: 278\n  extra: 150"}
+{"text": "For a crown, we give 285% of the base price and 50 euros more.", "answer": "crown:\n  percent: 285\n  extra: 50"}
+{"text": "For a crown, you get 150 euros and 166% of the base price.", "answer": "crown:\n  percent: 166\n  extra: 150"}
+{"text": "For a hearing aid, you get 50 euros and 322% of the base price.", "answer": "hearing aid:\n  percent: 322\n  extra: 50"}
+{"text": "For a cleaning, we give 228% of the base price.", "answer": "cleaning:\n  percent: 228\n  extra: 0"}
+{"text": "For a hearing aid, we give 377% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 377\n  extra: 200"}
+{"text": "For a hearing aid, we give 185% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 185\n  extra: 50"}
+{"text": "crown: 193% of the base price", "answer": "crown:\n  percent: 193\n  extra: 0"}
+{"text": "For a hearing aid, we give 360% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 360\n  extra: 50"}
+{"text": "For a cleaning, we give 292% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 292\n  extra: 200"}
+{"text": "For a cleaning, we give 190% of the base price.", "answer": "cleaning:\n  percent: 190\n  extra: 0"}
+{"text": "cleaning: 106% of the base price + 100 euros", "answer": "cleaning:\n  percent: 106\n  extra: 100"}
+{"text": "For a hearing aid, you get 150 euros and 277% of the base price.", "answer": "hearing aid:\n  percent: 277\n  extra: 150"}
+{"text": "For a hearing aid, you get 150 euros and 229% of the base price.", "answer": "hearing aid:\n  percent: 229\n  extra: 150"}
+{"text": "For a cleaning, you get 200 euros and 294% of the base price.", "answer": "cleaning:\n  percent: 294\n  extra: 200"}
+{"text": "For a cleaning, we give 206% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 206\n  extra: 150"}
+{"text": "For a crown, we give 315% of the base price.", "answer": "crown:\n  percent: 315\n  extra: 0"}
+{"text": "For a cleaning, you get 50 euros and 272% of the base price.", "answer": "cleaning:\n  percent: 272\n  extra: 50"}
+{"text": "cleaning: 335% of the base price", "answer": "cleaning:\n  percent: 335\n  extra: 0"}
+{"text": "For a crown, you get 50 euros and 211% of the base price.", "answer": "crown:\n  percent: 211\n  extra: 50"}
+{"text": "cleaning: 100 euros + 264% of the base price", "answer": "cleaning:\n  percent: 264\n  extra: 100"}
+{"text": "cleaning: 255% of the base price", "answer": "cleaning:\n  percent: 255\n  extra: 0"}
+{"text": "cleaning: 214% of the base price + 50 euros", "answer": "cleaning:\n  percent: 214\n  extra: 50"}
+{"text": "For a cleaning, we give 118% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 118\n  extra: 100"}
+{"text": "cleaning: 304% of the base price + 100 euros", "answer": "cleaning:\n  percent: 304\n  extra: 100"}
+{"text": "crown: 169% of the base price + 50 euros", "answer": "crown:\n  percent: 169\n  extra: 50"}
+{"text": "cleaning: 380% of the base price + 50 euros", "answer": "cleaning:\n  percent: 380\n  extra: 50"}
+{"text": "hearing aid: 150 euros + 137% of the base price", "answer": "hearing aid:\n  percent: 137\n  extra: 150"}
+{"text": "crown: 100 euros + 172% of the base price", "answer": "crown:\n  percent: 172\n  extra: 100"}
+{"text": "crown: 344% of the base price + 200 euros", "answer": "crown:\n  percent: 344\n  extra: 200"}
+{"text": "For a hearing aid, we give 178% of the base price.", "answer": "hearing aid:\n  percent: 178\n  extra: 0"}
+{"text": "For a hearing aid, we give 275% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 275\n  extra: 150"}
+{"text": "For a cleaning, we give 180% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 180\n  extra: 50"}
+{"text": "For a cleaning, you get 150 euros and 262% of the base price.", "answer": "cleaning:\n  percent: 262\n  extra: 150"}
+{"text": "For a crown, we give 240% of the base price.", "answer": "crown:\n  percent: 240\n  extra: 0"}
+{"text": "For a hearing aid, we give 163% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 163\n  extra: 200"}
+{"text": "For a cleaning, you get 200 euros and 247% of the base price.", "answer": "cleaning:\n  percent: 247\n  extra: 200"}
+{"text": "For a hearing aid, we give 226% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 226\n  extra: 50"}
+{"text": "For a hearing aid, we give 253% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 253\n  extra: 150"}
+{"text": "hearing aid: 200 euros + 101% of the base price", "answer": "hearing aid:\n  percent: 101\n  extra: 200"}
+{"text": "For a crown, you get 150 euros and 287% of the base price.", "answer": "crown:\n  percent: 287\n  extra: 150"}
+{"text": "hearing aid: 390% of the base price", "answer": "hearing aid:\n  percent: 390\n  extra: 0"}
+{"text": "cleaning: 50 euros + 355% of the base price", "answer": "cleaning:\n  percent: 355\n  extra: 50"}
+{"text": "For a crown, you get 100 euros and 144% of the base price.", "answer": "crown:\n  percent: 144\n  extra: 100"}
+{"text": "cleaning: 385% of the base price", "answer": "cleaning:\n  percent: 385\n  extra: 0"}
+{"text": "hearing aid: 150 euros + 344% of the base price", "answer": "hearing aid:\n  percent: 344\n  extra: 150"}
+{"text": "For a cleaning, we give 290% of the base price.", "answer": "cleaning:\n  percent: 290\n  extra: 0"}
+{"text": "crown: 371% of the base price", "answer": "crown:\n  percent: 371\n  extra: 0"}
+{"text": "crown: 50 euros + 359% of the base price", "answer": "crown:\n  percent: 359\n  extra: 50"}
+{"text": "For a cleaning, we give 246% of the base price.", "answer": "cleaning:\n  percent: 246\n  extra: 0"}
+{"text": "crown: 196% of the base price", "answer": "crown:\n  percent: 196\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 302% of the base price.", "answer": "hearing aid:\n  percent: 302\n  extra: 150"}
+{"text": "cleaning: 233% of the base price", "answer": "cleaning:\n  percent: 233\n  extra: 0"}
+{"text": "For a cleaning, you get 50 euros and 260% of the base price.", "answer": "cleaning:\n  percent: 260\n  extra: 50"}
+{"text": "crown: 100 euros + 279% of the base price", "answer": "crown:\n  percent: 279\n  extra: 100"}
+{"text": "cleaning: 50 euros + 110% of the base price", "answer": "cleaning:\n  percent: 110\n  extra: 50"}
+{"text": "crown: 240% of the base price + 150 euros", "answer": "crown:\n  percent: 240\n  extra: 150"}
+{"text": "For a hearing aid, we give 152% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 152\n  extra: 150"}
+{"text": "For a cleaning, you get 50 euros and 211% of the base price.", "answer": "cleaning:\n  percent: 211\n  extra: 50"}
+{"text": "crown: 174% of the base price + 150 euros", "answer": "crown:\n  percent: 174\n  extra: 150"}
+{"text": "For a crown, you get 200 euros and 278% of the base price.", "answer": "crown:\n  percent: 278\n  extra: 200"}
+{"text": "For a crown, we give 282% of the base price and 50 euros more.", "answer": "crown:\n  percent: 282\n  extra: 50"}
+{"text": "cleaning: 100 euros + 119% of the base price", "answer": "cleaning:\n  percent: 119\n  extra: 100"}
+{"text": "For a hearing aid, you get 150 euros and 252% of the base price.", "answer": "hearing aid:\n  percent: 252\n  extra: 150"}
+{"text": "crown: 341% of the base price + 150 euros", "answer": "crown:\n  percent: 341\n  extra: 150"}
+{"text": "For a hearing aid, we give 131% of the base price.", "answer": "hearing aid:\n  percent: 131\n  extra: 0"}
+{"text": "For a cleaning, we give 178% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 178\n  extra: 50"}
+{"text": "cleaning: 200 euros + 196% of the base price", "answer": "cleaning:\n  percent: 196\n  extra: 200"}
+{"text": "crown: 50 euros + 359% of the base price", "answer": "crown:\n  percent: 359\n  extra: 50"}
+{"text": "For a cleaning, we give 256% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 256\n  extra: 50"}
+{"text": "For a crown, we give 129% of the base price and 100 euros more.", "answer": "crown:\n  percent: 129\n  extra: 100"}
+{"text": "For a hearing aid, we give 300% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 300\n  extra: 200"}
+{"text": "cleaning: 209% of the base price", "answer": "cleaning:\n  percent: 209\n  extra: 0"}
+{"text": "hearing aid: 50 euros + 304% of the base price", "answer": "hearing aid:\n  percent: 304\n  extra: 50"}
+{"text": "For a crown, you get 50 euros and 335% of the base price.", "answer": "crown:\n  percent: 335\n  extra: 50"}
+{"text": "crown: 150 euros + 221% of the base price", "answer": "crown:\n  percent: 221\n  extra: 150"}
+{"text": "For a hearing aid, you get 100 euros and 215% of the base price.", "answer": "hearing aid:\n  percent: 215\n  extra: 100"}
+{"text": "hearing aid: 103% of the base price", "answer": "hearing aid:\n  percent: 103\n  extra: 0"}
+{"text": "hearing aid: 150% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 150\n  extra: 150"}
+{"text": "For a hearing aid, we give 144% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 144\n  extra: 200"}
+{"text": "crown: 200 euros + 190% of the base price", "answer": "crown:\n  percent: 190\n  extra: 200"}
+{"text": "crown: 50 euros + 208% of the base price", "answer": "crown:\n  percent: 208\n  extra: 50"}
+{"text": "cleaning: 375% of the base price", "answer": "cleaning:\n  percent: 375\n  extra: 0"}
+{"text": "hearing aid: 339% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 339\n  extra: 150"}
+{"text": "crown: 283% of the base price + 100 euros", "answer": "crown:\n  percent: 283\n  extra: 100"}
+{"text": "For a cleaning, we give 334% of the base price.", "answer": "cleaning:\n  percent: 334\n  extra: 0"}
+{"text": "crown: 360% of the base price", "answer": "crown:\n  percent: 360\n  extra: 0"}
+{"text": "For a crown, we give 219% of the base price.", "answer": "crown:\n  percent: 219\n  extra: 0"}
+{"text": "For a crown, we give 103% of the base price and 200 euros more.", "answer": "crown:\n  percent: 103\n  extra: 200"}
+{"text": "hearing aid: 200 euros + 134% of the base price", "answer": "hearing aid:\n  percent: 134\n  extra: 200"}
+{"text": "For a hearing aid, you get 150 euros and 290% of the base price.", "answer": "hearing aid:\n  percent: 290\n  extra: 150"}
+{"text": "hearing aid: 150 euros + 263% of the base price", "answer": "hearing aid:\n  percent: 263\n  extra: 150"}
+{"text": "For a hearing aid, you get 150 euros and 109% of the base price.", "answer": "hearing aid:\n  percent: 109\n  extra: 150"}
+{"text": "crown: 230% of the base price + 150 euros", "answer": "crown:\n  percent: 230\n  extra: 150"}
+{"text": "cleaning: 223% of the base price + 50 euros", "answer": "cleaning:\n  percent: 223\n  extra: 50"}
+{"text": "For a hearing aid, we give 349% of the base price.", "answer": "hearing aid:\n  percent: 349\n  extra: 0"}
+{"text": "cleaning: 214% of the base price", "answer": "cleaning:\n  percent: 214\n  extra: 0"}
+{"text": "For a crown, we give 351% of the base price and 150 euros more.", "answer": "crown:\n  percent: 351\n  extra: 150"}
+{"text": "hearing aid: 100 euros + 133% of the base price", "answer": "hearing aid:\n  percent: 133\n  extra: 100"}
+{"text": "hearing aid: 50 euros + 155% of the base price", "answer": "hearing aid:\n  percent: 155\n  extra: 50"}
+{"text": "crown: 100 euros + 355% of the base price", "answer": "crown:\n  percent: 355\n  extra: 100"}
+{"text": "For a crown, we give 260% of the base price and 200 euros more.", "answer": "crown:\n  percent: 260\n  extra: 200"}
+{"text": "For a hearing aid, you get 50 euros and 247% of the base price.", "answer": "hearing aid:\n  percent: 247\n  extra: 50"}
+{"text": "cleaning: 358% of the base price + 200 euros", "answer": "cleaning:\n  percent: 358\n  extra: 200"}
+{"text": "cleaning: 100 euros + 267% of the base price", "answer": "cleaning:\n  percent: 267\n  extra: 100"}
+{"text": "hearing aid: 100 euros + 348% of the base price", "answer": "hearing aid:\n  percent: 348\n  extra: 100"}
+{"text": "For a cleaning, we give 110% of the base price.", "answer": "cleaning:\n  percent: 110\n  extra: 0"}
+{"text": "For a hearing aid, you get 200 euros and 310% of the base price.", "answer": "hearing aid:\n  percent: 310\n  extra: 200"}
+{"text": "For a cleaning, we give 382% of the base price.", "answer": "cleaning:\n  percent: 382\n  extra: 0"}
+{"text": "hearing aid: 362% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 362\n  extra: 200"}
+{"text": "For a cleaning, we give 162% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 162\n  extra: 200"}
+{"text": "For a hearing aid, we give 212% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 212\n  extra: 200"}
+{"text": "For a crown, we give 274% of the base price and 50 euros more.", "answer": "crown:\n  percent: 274\n  extra: 50"}
+{"text": "For a hearing aid, you get 200 euros and 320% of the base price.", "answer": "hearing aid:\n  percent: 320\n  extra: 200"}
+{"text": "hearing aid: 326% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 326\n  extra: 200"}
+{"text": "For a crown, you get 50 euros and 119% of the base price.", "answer": "crown:\n  percent: 119\n  extra: 50"}
+{"text": "crown: 50 euros + 180% of the base price", "answer": "crown:\n  percent: 180\n  extra: 50"}
+{"text": "cleaning: 107% of the base price + 100 euros", "answer": "cleaning:\n  percent: 107\n  extra: 100"}
+{"text": "crown: 150 euros + 318% of the base price", "answer": "crown:\n  percent: 318\n  extra: 150"}
+{"text": "crown: 333% of the base price + 150 euros", "answer": "crown:\n  percent: 333\n  extra: 150"}
+{"text": "hearing aid: 135% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 135\n  extra: 100"}
+{"text": "cleaning: 100 euros + 161% of the base price", "answer": "cleaning:\n  percent: 161\n  extra: 100"}
+{"text": "cleaning: 200 euros + 255% of the base price", "answer": "cleaning:\n  percent: 255\n  extra: 200"}
+{"text": "For a cleaning, we give 215% of the base price.", "answer": "cleaning:\n  percent: 215\n  extra: 0"}
+{"text": "crown: 50 euros + 260% of the base price", "answer": "crown:\n  percent: 260\n  extra: 50"}
+{"text": "hearing aid: 285% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 285\n  extra: 150"}
+{"text": "crown: 359% of the base price", "answer": "crown:\n  percent: 359\n  extra: 0"}
+{"text": "For a crown, we give 246% of the base price.", "answer": "crown:\n  percent: 246\n  extra: 0"}
+{"text": "For a crown, we give 230% of the base price and 150 euros more.", "answer": "crown:\n  percent: 230\n  extra: 150"}
+{"text": "hearing aid: 200 euros + 224% of the base price", "answer": "hearing aid:\n  percent: 224\n  extra: 200"}
+{"text": "crown: 291% of the base price + 50 euros", "answer": "crown:\n  percent: 291\n  extra: 50"}
+{"text": "For a crown, you get 150 euros and 218% of the base price.", "answer": "crown:\n  percent: 218\n  extra: 150"}
+{"text": "For a hearing aid, we give 109% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 109\n  extra: 100"}
+{"text": "For a cleaning, we give 142% of the base price.", "answer": "cleaning:\n  percent: 142\n  extra: 0"}
+{"text": "For a hearing aid, we give 358% of the base price.", "answer": "hearing aid:\n  percent: 358\n  extra: 0"}
+{"text": "crown: 200 euros + 201% of the base price", "answer": "crown:\n  percent: 201\n  extra: 200"}
+{"text": "hearing aid: 200 euros + 252% of the base price", "answer": "hearing aid:\n  percent: 252\n  extra: 200"}
+{"text": "cleaning: 311% of the base price + 100 euros", "answer": "cleaning:\n  percent: 311\n  extra: 100"}
+{"text": "crown: 183% of the base price", "answer": "crown:\n  percent: 183\n  extra: 0"}
+{"text": "cleaning: 200 euros + 113% of the base price", "answer": "cleaning:\n  percent: 113\n  extra: 200"}
+{"text": "For a hearing aid, we give 113% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 113\n  extra: 100"}
+{"text": "For a cleaning, we give 106% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 106\n  extra: 100"}
+{"text": "crown: 297% of the base price + 50 euros", "answer": "crown:\n  percent: 297\n  extra: 50"}
+{"text": "hearing aid: 208% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 208\n  extra: 50"}
+{"text": "For a cleaning, we give 289% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 289\n  extra: 150"}
+{"text": "For a crown, you get 50 euros and 368% of the base price.", "answer": "crown:\n  percent: 368\n  extra: 50"}
+{"text": "For a crown, we give 272% of the base price and 100 euros more.", "answer": "crown:\n  percent: 272\n  extra: 100"}
+{"text": "For a cleaning, we give 226% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 226\n  extra: 150"}
+{"text": "For a crown, you get 50 euros and 221% of the base price.", "answer": "crown:\n  percent: 221\n  extra: 50"}
+{"text": "For a crown, we give 147% of the base price and 150 euros more.", "answer": "crown:\n  percent: 147\n  extra: 150"}
+{"text": "For a hearing aid, we give 123% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 123\n  extra: 150"}
+{"text": "For a crown, we give 171% of the base price.", "answer": "crown:\n  percent: 171\n  extra: 0"}
+{"text": "crown: 50 euros + 216% of the base price", "answer": "crown:\n  percent: 216\n  extra: 50"}
+{"text": "crown: 50 euros + 154% of the base price", "answer": "crown:\n  percent: 154\n  extra: 50"}
+{"text": "For a hearing aid, you get 100 euros and 177% of the base price.", "answer": "hearing aid:\n  percent: 177\n  extra: 100"}
+{"text": "hearing aid: 50 euros + 196% of the base price", "answer": "hearing aid:\n  percent: 196\n  extra: 50"}
+{"text": "For a crown, we give 251% of the base price and 50 euros more.", "answer": "crown:\n  percent: 251\n  extra: 50"}
+{"text": "hearing aid: 152% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 152\n  extra: 100"}
+{"text": "cleaning: 355% of the base price + 150 euros", "answer": "cleaning:\n  percent: 355\n  extra: 150"}
+{"text": "For a hearing aid, you get 50 euros and 359% of the base price.", "answer": "hearing aid:\n  percent: 359\n  extra: 50"}
+{"text": "cleaning: 295% of the base price", "answer": "cleaning:\n  percent: 295\n  extra: 0"}
+{"text": "hearing aid: 150 euros + 118% of the base price", "answer": "hearing aid:\n  percent: 118\n  extra: 150"}
+{"text": "For a hearing aid, we give 170% of the base price.", "answer": "hearing aid:\n  percent: 170\n  extra: 0"}
+{"text": "crown: 200 euros + 349% of the base price", "answer": "crown:\n  percent: 349\n  extra: 200"}
+{"text": "cleaning: 231% of the base price + 200 euros", "answer": "cleaning:\n  percent: 231\n  extra: 200"}
+{"text": "hearing aid: 380% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 380\n  extra: 200"}
+{"text": "For a hearing aid, we give 194% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 194\n  extra: 100"}
+{"text": "For a hearing aid, we give 193% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 193\n  extra: 100"}
+{"text": "For a crown, you get 150 euros and 251% of the base price.", "answer": "crown:\n  percent: 251\n  extra: 150"}
+{"text": "For a cleaning, you get 50 euros and 227% of the base price.", "answer": "cleaning:\n  percent: 227\n  extra: 50"}
+{"text": "hearing aid: 150 euros + 321% of the base price", "answer": "hearing aid:\n  percent: 321\n  extra: 150"}
+{"text": "cleaning: 150 euros + 208% of the base price", "answer": "cleaning:\n  percent: 208\n  extra: 150"}
+{"text": "crown: 220% of the base price + 200 euros", "answer": "crown:\n  percent: 220\n  extra: 200"}
+{"text": "For a hearing aid, we give 224% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 224\n  extra: 150"}
+{"text": "For a crown, you get 200 euros and 243% of the base price.", "answer": "crown:\n  percent: 243\n  extra: 200"}
+{"text": "For a cleaning, we give 227% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 227\n  extra: 100"}
+{"text": "For a cleaning, we give 225% of the base price.", "answer": "cleaning:\n  percent: 225\n  extra: 0"}
+{"text": "For a cleaning, you get 50 euros and 400% of the base price.", "answer": "cleaning:\n  percent: 400\n  extra: 50"}
+{"text": "For a crown, you get 100 euros and 197% of the base price.", "answer": "crown:\n  percent: 197\n  extra: 100"}
+{"text": "For a crown, we give 295% of the base price.", "answer": "crown:\n  percent: 295\n  extra: 0"}
+{"text": "For a crown, we give 192% of the base price and 200 euros more.", "answer": "crown:\n  percent: 192\n  extra: 200"}
+{"text": "For a hearing aid, you get 50 euros and 148% of the base price.", "answer": "hearing aid:\n  percent: 148\n  extra: 50"}
+{"text": "crown: 103% of the base price", "answer": "crown:\n  percent: 103\n  extra: 0"}
+{"text": "For a cleaning, you get 100 euros and 179% of the base price.", "answer": "cleaning:\n  percent: 179\n  extra: 100"}
+{"text": "crown: 200 euros + 142% of the base price", "answer": "crown:\n  percent: 142\n  extra: 200"}
+{"text": "crown: 100 euros + 374% of the base price", "answer": "crown:\n  percent: 374\n  extra: 100"}
+{"text": "hearing aid: 270% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 270\n  extra: 200"}
+{"text": "hearing aid: 190% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 190\n  extra: 100"}
+{"text": "crown: 172% of the base price + 50 euros", "answer": "crown:\n  percent: 172\n  extra: 50"}
+{"text": "crown: 100 euros + 345% of the base price", "answer": "crown:\n  percent: 345\n  extra: 100"}
+{"text": "For a hearing aid, we give 294% of the base price.", "answer": "hearing aid:\n  percent: 294\n  extra: 0"}
+{"text": "cleaning: 169% of the base price", "answer": "cleaning:\n  percent: 169\n  extra: 0"}
+{"text": "hearing aid: 150 euros + 400% of the base price", "answer": "hearing aid:\n  percent: 400\n  extra: 150"}
+{"text": "hearing aid: 100 euros + 100% of the base price", "answer": "hearing aid:\n  percent: 100\n  extra: 100"}
+{"text": "For a crown, you get 200 euros and 171% of the base price.", "answer": "crown:\n  percent: 171\n  extra: 200"}
+{"text": "hearing aid: 126% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 126\n  extra: 50"}
+{"text": "crown: 100 euros + 281% of the base price", "answer": "crown:\n  percent: 281\n  extra: 100"}
+{"text": "For a cleaning, you get 50 euros and 364% of the base price.", "answer": "cleaning:\n  percent: 364\n  extra: 50"}
+{"text": "For a hearing aid, you get 100 euros and 234% of the base price.", "answer": "hearing aid:\n  percent: 234\n  extra: 100"}
+{"text": "For a hearing aid, you get 50 euros and 118% of the base price.", "answer": "hearing aid:\n  percent: 118\n  extra: 50"}
+{"text": "For a cleaning, you get 200 euros and 368% of the base price.", "answer": "cleaning:\n  percent: 368\n  extra: 200"}
+{"text": "For a hearing aid, we give 238% of the base price.", "answer": "hearing aid:\n  percent: 238\n  extra: 0"}
+{"text": "For a hearing aid, you get 200 euros and 250% of the base price.", "answer": "hearing aid:\n  percent: 250\n  extra: 200"}
+{"text": "For a cleaning, we give 220% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 220\n  extra: 100"}
+{"text": "For a crown, we give 170% of the base price and 150 euros more.", "answer": "crown:\n  percent: 170\n  extra: 150"}
+{"text": "crown: 190% of the base price + 100 euros", "answer": "crown:\n  percent: 190\n  extra: 100"}
+{"text": "For a hearing aid, we give 283% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 283\n  extra: 200"}
+{"text": "For a crown, we give 117% of the base price.", "answer": "crown:\n  percent: 117\n  extra: 0"}
+{"text": "hearing aid: 227% of the base price", "answer": "hearing aid:\n  percent: 227\n  extra: 0"}
+{"text": "crown: 200 euros + 120% of the base price", "answer": "crown:\n  percent: 120\n  extra: 200"}
+{"text": "For a hearing aid, you get 200 euros and 301% of the base price.", "answer": "hearing aid:\n  percent: 301\n  extra: 200"}
+{"text": "crown: 271% of the base price + 100 euros", "answer": "crown:\n  percent: 271\n  extra: 100"}
+{"text": "hearing aid: 166% of the base price", "answer": "hearing aid:\n  percent: 166\n  extra: 0"}
+{"text": "hearing aid: 116% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 116\n  extra: 150"}
+{"text": "For a crown, you get 50 euros and 195% of the base price.", "answer": "crown:\n  percent: 195\n  extra: 50"}
+{"text": "crown: 288% of the base price + 50 euros", "answer": "crown:\n  percent: 288\n  extra: 50"}
+{"text": "hearing aid: 357% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 357\n  extra: 50"}
+{"text": "cleaning: 375% of the base price", "answer": "cleaning:\n  percent: 375\n  extra: 0"}
+{"text": "crown: 277% of the base price + 100 euros", "answer": "crown:\n  percent: 277\n  extra: 100"}
+{"text": "crown: 138% of the base price + 200 euros", "answer": "crown:\n  percent: 138\n  extra: 200"}
+{"text": "hearing aid: 324% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 324\n  extra: 200"}
+{"text": "hearing aid: 246% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 246\n  extra: 200"}
+{"text": "For a cleaning, we give 346% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 346\n  extra: 50"}
+{"text": "For a hearing aid, we give 161% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 161\n  extra: 200"}
+{"text": "hearing aid: 158% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 158\n  extra: 200"}
+{"text": "For a crown, we give 190% of the base price.", "answer": "crown:\n  percent: 190\n  extra: 0"}
+{"text": "For a hearing aid, we give 169% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 169\n  extra: 50"}
+{"text": "cleaning: 100 euros + 296% of the base price", "answer": "cleaning:\n  percent: 296\n  extra: 100"}
+{"text": "crown: 291% of the base price + 200 euros", "answer": "crown:\n  percent: 291\n  extra: 200"}
+{"text": "hearing aid: 345% of the base price", "answer": "hearing aid:\n  percent: 345\n  extra: 0"}
+{"text": "For a hearing aid, we give 191% of the base price.", "answer": "hearing aid:\n  percent: 191\n  extra: 0"}
+{"text": "For a cleaning, we give 289% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 289\n  extra: 150"}
+{"text": "crown: 200 euros + 233% of the base price", "answer": "crown:\n  percent: 233\n  extra: 200"}
+{"text": "For a cleaning, we give 154% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 154\n  extra: 200"}
+{"text": "hearing aid: 105% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 105\n  extra: 150"}
+{"text": "For a cleaning, we give 353% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 353\n  extra: 200"}
+{"text": "For a hearing aid, we give 165% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 165\n  extra: 50"}
+{"text": "crown: 155% of the base price + 150 euros", "answer": "crown:\n  percent: 155\n  extra: 150"}
+{"text": "For a cleaning, you get 150 euros and 206% of the base price.", "answer": "cleaning:\n  percent: 206\n  extra: 150"}
+{"text": "For a hearing aid, we give 164% of the base price.", "answer": "hearing aid:\n  percent: 164\n  extra: 0"}
+{"text": "hearing aid: 50 euros + 185% of the base price", "answer": "hearing aid:\n  percent: 185\n  extra: 50"}
+{"text": "cleaning: 348% of the base price + 150 euros", "answer": "cleaning:\n  percent: 348\n  extra: 150"}
+{"text": "hearing aid: 100 euros + 131% of the base price", "answer": "hearing aid:\n  percent: 131\n  extra: 100"}
+{"text": "hearing aid: 232% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 232\n  extra: 150"}
+{"text": "cleaning: 150 euros + 138% of the base price", "answer": "cleaning:\n  percent: 138\n  extra: 150"}
+{"text": "For a hearing aid, you get 150 euros and 345% of the base price.", "answer": "hearing aid:\n  percent: 345\n  extra: 150"}
+{"text": "For a crown, you get 150 euros and 187% of the base price.", "answer": "crown:\n  percent: 187\n  extra: 150"}
+{"text": "crown: 200 euros + 228% of the base price", "answer": "crown:\n  percent: 228\n  extra: 200"}
+{"text": "For a crown, we give 246% of the base price and 100 euros more.", "answer": "crown:\n  percent: 246\n  extra: 100"}
+{"text": "For a crown, you get 150 euros and 282% of the base price.", "answer": "crown:\n  percent: 282\n  extra: 150"}
+{"text": "crown: 294% of the base price", "answer": "crown:\n  percent: 294\n  extra: 0"}
+{"text": "For a cleaning, we give 336% of the base price.", "answer": "cleaning:\n  percent: 336\n  extra: 0"}
+{"text": "For a cleaning, we give 224% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 224\n  extra: 200"}
+{"text": "For a cleaning, we give 308% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 308\n  extra: 50"}
+{"text": "For a cleaning, you get 150 euros and 365% of the base price.", "answer": "cleaning:\n  percent: 365\n  extra: 150"}
+{"text": "For a hearing aid, you get 100 euros and 170% of the base price.", "answer": "hearing aid:\n  percent: 170\n  extra: 100"}
+{"text": "For a crown, you get 100 euros and 346% of the base price.", "answer": "crown:\n  percent: 346\n  extra: 100"}
+{"text": "crown: 100 euros + 142% of the base price", "answer": "crown:\n  percent: 142\n  extra: 100"}
+{"text": "hearing aid: 100 euros + 100% of the base price", "answer": "hearing aid:\n  percent: 100\n  extra: 100"}
+{"text": "hearing aid: 200 euros + 227% of the base price", "answer": "hearing aid:\n  percent: 227\n  extra: 200"}
+{"text": "For a hearing aid, you get 100 euros and 343% of the base price.", "answer": "hearing aid:\n  percent: 343\n  extra: 100"}
+{"text": "cleaning: 150 euros + 353% of the base price", "answer": "cleaning:\n  percent: 353\n  extra: 150"}
+{"text": "For a hearing aid, you get 50 euros and 355% of the base price.", "answer": "hearing aid:\n  percent: 355\n  extra: 50"}
+{"text": "For a crown, we give 216% of the base price and 50 euros more.", "answer": "crown:\n  percent: 216\n  extra: 50"}
+{"text": "For a crown, we give 256% of the base price and 200 euros more.", "answer": "crown:\n  percent: 256\n  extra: 200"}
+{"text": "For a hearing aid, we give 220% of the base price.", "answer": "hearing aid:\n  percent: 220\n  extra: 0"}
+{"text": "cleaning: 200 euros + 143% of the base price", "answer": "cleaning:\n  percent: 143\n  extra: 200"}
+{"text": "crown: 50 euros + 279% of the base price", "answer": "crown:\n  percent: 279\n  extra: 50"}
+{"text": "cleaning: 200 euros + 132% of the base price", "answer": "cleaning:\n  percent: 132\n  extra: 200"}
+{"text": "crown: 100 euros + 397% of the base price", "answer": "crown:\n  percent: 397\n  extra: 100"}
+{"text": "For a hearing aid, you get 150 euros and 286% of the base price.", "answer": "hearing aid:\n  percent: 286\n  extra: 150"}
+{"text": "hearing aid: 293% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 293\n  extra: 200"}
+{"text": "For a cleaning, we give 378% of the base price.", "answer": "cleaning:\n  percent: 378\n  extra: 0"}
+{"text": "hearing aid: 50 euros + 231% of the base price", "answer": "hearing aid:\n  percent: 231\n  extra: 50"}
+{"text": "hearing aid: 200 euros + 319% of the base price", "answer": "hearing aid:\n  percent: 319\n  extra: 200"}
+{"text": "cleaning: 210% of the base price + 200 euros", "answer": "cleaning:\n  percent: 210\n  extra: 200"}
+{"text": "hearing aid: 150 euros + 379% of the base price", "answer": "hearing aid:\n  percent: 379\n  extra: 150"}
+{"text": "cleaning: 50 euros + 115% of the base price", "answer": "cleaning:\n  percent: 115\n  extra: 50"}
+{"text": "For a hearing aid, you get 150 euros and 330% of the base price.", "answer": "hearing aid:\n  percent: 330\n  extra: 150"}
+{"text": "For a hearing aid, you get 50 euros and 212% of the base price.", "answer": "hearing aid:\n  percent: 212\n  extra: 50"}
+{"text": "For a hearing aid, you get 100 euros and 136% of the base price.", "answer": "hearing aid:\n  percent: 136\n  extra: 100"}
+{"text": "cleaning: 113% of the base price", "answer": "cleaning:\n  percent: 113\n  extra: 0"}
+{"text": "For a cleaning, we give 369% of the base price.", "answer": "cleaning:\n  percent: 369\n  extra: 0"}
+{"text": "For a cleaning, we give 176% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 176\n  extra: 150"}
+{"text": "For a crown, you get 200 euros and 364% of the base price.", "answer": "crown:\n  percent: 364\n  extra: 200"}
+{"text": "hearing aid: 100 euros + 229% of the base price", "answer": "hearing aid:\n  percent: 229\n  extra: 100"}
+{"text": "cleaning: 361% of the base price", "answer": "cleaning:\n  percent: 361\n  extra: 0"}
+{"text": "For a cleaning, you get 150 euros and 308% of the base price.", "answer": "cleaning:\n  percent: 308\n  extra: 150"}
+{"text": "hearing aid: 288% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 288\n  extra: 150"}
+{"text": "crown: 261% of the base price", "answer": "crown:\n  percent: 261\n  extra: 0"}
+{"text": "crown: 121% of the base price + 200 euros", "answer": "crown:\n  percent: 121\n  extra: 200"}
+{"text": "crown: 185% of the base price + 150 euros", "answer": "crown:\n  percent: 185\n  extra: 150"}
+{"text": "For a hearing aid, we give 188% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 188\n  extra: 150"}
+{"text": "For a cleaning, you get 150 euros and 218% of the base price.", "answer": "cleaning:\n  percent: 218\n  extra: 150"}
+{"text": "cleaning: 355% of the base price + 50 euros", "answer": "cleaning:\n  percent: 355\n  extra: 50"}
+{"text": "For a crown, you get 150 euros and 224% of the base price.", "answer": "crown:\n  percent: 224\n  extra: 150"}
+{"text": "For a crown, we give 391% of the base price.", "answer": "crown:\n  percent: 391\n  extra: 0"}
+{"text": "cleaning: 104% of the base price", "answer": "cleaning:\n  percent: 104\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 275% of the base price.", "answer": "hearing aid:\n  percent: 275\n  extra: 150"}
+{"text": "crown: 50 euros + 251% of the base price", "answer": "crown:\n  percent: 251\n  extra: 50"}
+{"text": "For a hearing aid, we give 226% of the base price.", "answer": "hearing aid:\n  percent: 226\n  extra: 0"}
+{"text": "crown: 202% of the base price", "answer": "crown:\n  percent: 202\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 250% of the base price.", "answer": "hearing aid:\n  percent: 250\n  extra: 150"}
+{"text": "crown: 101% of the base price + 50 euros", "answer": "crown:\n  percent: 101\n  extra: 50"}
+{"text": "For a cleaning, you get 200 euros and 269% of the base price.", "answer": "cleaning:\n  percent: 269\n  extra: 200"}
+{"text": "cleaning: 370% of the base price + 100 euros", "answer": "cleaning:\n  percent: 370\n  extra: 100"}
+{"text": "For a crown, we give 338% of the base price and 100 euros more.", "answer": "crown:\n  percent: 338\n  extra: 100"}
+{"text": "crown: 339% of the base price + 200 euros", "answer": "crown:\n  percent: 339\n  extra: 200"}
+{"text": "For a cleaning, you get 100 euros and 266% of the base price.", "answer": "cleaning:\n  percent: 266\n  extra: 100"}
+{"text": "For a hearing aid, we give 273% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 273\n  extra: 50"}
+{"text": "crown: 345% of the base price", "answer": "crown:\n  percent: 345\n  extra: 0"}
+{"text": "cleaning: 150 euros + 180% of the base price", "answer": "cleaning:\n  percent: 180\n  extra: 150"}
+{"text": "crown: 196% of the base price + 150 euros", "answer": "crown:\n  percent: 196\n  extra: 150"}
+{"text": "For a cleaning, we give 262% of the base price.", "answer": "cleaning:\n  percent: 262\n  extra: 0"}
+{"text": "For a hearing aid, we give 315% of the base price.", "answer": "hearing aid:\n  percent: 315\n  extra: 0"}
+{"text": "crown: 100 euros + 219% of the base price", "answer": "crown:\n  percent: 219\n  extra: 100"}
+{"text": "hearing aid: 197% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 197\n  extra: 100"}
+{"text": "cleaning: 217% of the base price + 100 euros", "answer": "cleaning:\n  percent: 217\n  extra: 100"}
+{"text": "For a cleaning, you get 150 euros and 156% of the base price.", "answer": "cleaning:\n  percent: 156\n  extra: 150"}
+{"text": "hearing aid: 100 euros + 184% of the base price", "answer": "hearing aid:\n  percent: 184\n  extra: 100"}
+{"text": "hearing aid: 388% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 388\n  extra: 200"}
+{"text": "hearing aid: 347% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 347\n  extra: 150"}
+{"text": "For a crown, we give 389% of the base price and 50 euros more.", "answer": "crown:\n  percent: 389\n  extra: 50"}
+{"text": "hearing aid: 150 euros + 330% of the base price", "answer": "hearing aid:\n  percent: 330\n  extra: 150"}
+{"text": "cleaning: 169% of the base price", "answer": "cleaning:\n  percent: 169\n  extra: 0"}
+{"text": "hearing aid: 200 euros + 368% of the base price", "answer": "hearing aid:\n  percent: 368\n  extra: 200"}
+{"text": "crown: 200 euros + 215% of the base price", "answer": "crown:\n  percent: 215\n  extra: 200"}
+{"text": "For a crown, we give 173% of the base price.", "answer": "crown:\n  percent: 173\n  extra: 0"}
+{"text": "For a hearing aid, we give 350% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 350\n  extra: 100"}
+{"text": "cleaning: 208% of the base price + 200 euros", "answer": "cleaning:\n  percent: 208\n  extra: 200"}
+{"text": "For a cleaning, we give 232% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 232\n  extra: 100"}
+{"text": "For a crown, we give 285% of the base price and 100 euros more.", "answer": "crown:\n  percent: 285\n  extra: 100"}
+{"text": "For a cleaning, you get 100 euros and 102% of the base price.", "answer": "cleaning:\n  percent: 102\n  extra: 100"}
+{"text": "cleaning: 223% of the base price + 200 euros", "answer": "cleaning:\n  percent: 223\n  extra: 200"}
+{"text": "For a cleaning, we give 374% of the base price.", "answer": "cleaning:\n  percent: 374\n  extra: 0"}
+{"text": "hearing aid: 127% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 127\n  extra: 100"}
+{"text": "For a hearing aid, you get 200 euros and 172% of the base price.", "answer": "hearing aid:\n  percent: 172\n  extra: 200"}
+{"text": "hearing aid: 327% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 327\n  extra: 100"}
+{"text": "For a crown, you get 50 euros and 256% of the base price.", "answer": "crown:\n  percent: 256\n  extra: 50"}
+{"text": "For a crown, we give 111% of the base price.", "answer": "crown:\n  percent: 111\n  extra: 0"}
+{"text": "For a hearing aid, we give 353% of the base price.", "answer": "hearing aid:\n  percent: 353\n  extra: 0"}
+{"text": "For a hearing aid, we give 283% of the base price.", "answer": "hearing aid:\n  percent: 283\n  extra: 0"}
+{"text": "hearing aid: 200 euros + 372% of the base price", "answer": "hearing aid:\n  percent: 372\n  extra: 200"}
+{"text": "For a cleaning, we give 155% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 155\n  extra: 100"}
+{"text": "crown: 349% of the base price", "answer": "crown:\n  percent: 349\n  extra: 0"}
+{"text": "For a hearing aid, we give 257% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 257\n  extra: 150"}
+{"text": "For a hearing aid, we give 211% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 211\n  extra: 150"}
+{"text": "For a cleaning, you get 150 euros and 356% of the base price.", "answer": "cleaning:\n  percent: 356\n  extra: 150"}
+{"text": "cleaning: 200 euros + 156% of the base price", "answer": "cleaning:\n  percent: 156\n  extra: 200"}
+{"text": "crown: 193% of the base price", "answer": "crown:\n  percent: 193\n  extra: 0"}
+{"text": "crown: 100 euros + 242% of the base price", "answer": "crown:\n  percent: 242\n  extra: 100"}
+{"text": "crown: 339% of the base price + 50 euros", "answer": "crown:\n  percent: 339\n  extra: 50"}
+{"text": "crown: 378% of the base price + 50 euros", "answer": "crown:\n  percent: 378\n  extra: 50"}
+{"text": "cleaning: 328% of the base price + 100 euros", "answer": "cleaning:\n  percent: 328\n  extra: 100"}
+{"text": "For a crown, we give 360% of the base price.", "answer": "crown:\n  percent: 360\n  extra: 0"}
+{"text": "crown: 202% of the base price + 50 euros", "answer": "crown:\n  percent: 202\n  extra: 50"}
+{"text": "crown: 100 euros + 274% of the base price", "answer": "crown:\n  percent: 274\n  extra: 100"}
+{"text": "cleaning: 309% of the base price", "answer": "cleaning:\n  percent: 309\n  extra: 0"}
+{"text": "For a crown, you get 150 euros and 365% of the base price.", "answer": "crown:\n  percent: 365\n  extra: 150"}
+{"text": "For a crown, we give 331% of the base price and 150 euros more.", "answer": "crown:\n  percent: 331\n  extra: 150"}
+{"text": "For a hearing aid, you get 150 euros and 196% of the base price.", "answer": "hearing aid:\n  percent: 196\n  extra: 150"}
+{"text": "crown: 175% of the base price + 100 euros", "answer": "crown:\n  percent: 175\n  extra: 100"}
+{"text": "For a crown, we give 388% of the base price.", "answer": "crown:\n  percent: 388\n  extra: 0"}
+{"text": "For a hearing aid, we give 249% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 249\n  extra: 150"}
+{"text": "hearing aid: 50 euros + 136% of the base price", "answer": "hearing aid:\n  percent: 136\n  extra: 50"}
+{"text": "For a hearing aid, we give 371% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 371\n  extra: 200"}
+{"text": "For a cleaning, you get 50 euros and 193% of the base price.", "answer": "cleaning:\n  percent: 193\n  extra: 50"}
+{"text": "cleaning: 200 euros + 335% of the base price", "answer": "cleaning:\n  percent: 335\n  extra: 200"}
+{"text": "For a hearing aid, we give 155% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 155\n  extra: 200"}
+{"text": "hearing aid: 100 euros + 360% of the base price", "answer": "hearing aid:\n  percent: 360\n  extra: 100"}
+{"text": "For a hearing aid, we give 382% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 382\n  extra: 50"}
+{"text": "For a cleaning, we give 166% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 166\n  extra: 150"}
+{"text": "crown: 50 euros + 135% of the base price", "answer": "crown:\n  percent: 135\n  extra: 50"}
+{"text": "hearing aid: 389% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 389\n  extra: 200"}
+{"text": "crown: 200 euros + 284% of the base price", "answer": "crown:\n  percent: 284\n  extra: 200"}
+{"text": "For a cleaning, we give 174% of the base price.", "answer": "cleaning:\n  percent: 174\n  extra: 0"}
+{"text": "hearing aid: 251% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 251\n  extra: 50"}
+{"text": "For a cleaning, you get 100 euros and 208% of the base price.", "answer": "cleaning:\n  percent: 208\n  extra: 100"}
+{"text": "For a hearing aid, we give 197% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 197\n  extra: 150"}
+{"text": "For a cleaning, we give 178% of the base price.", "answer": "cleaning:\n  percent: 178\n  extra: 0"}
+{"text": "crown: 344% of the base price + 150 euros", "answer": "crown:\n  percent: 344\n  extra: 150"}
+{"text": "hearing aid: 192% of the base price", "answer": "hearing aid:\n  percent: 192\n  extra: 0"}
+{"text": "hearing aid: 50 euros + 340% of the base price", "answer": "hearing aid:\n  percent: 340\n  extra: 50"}
+{"text": "cleaning: 150 euros + 252% of the base price", "answer": "cleaning:\n  percent: 252\n  extra: 150"}
+{"text": "hearing aid: 289% of the base price", "answer": "hearing aid:\n  percent: 289\n  extra: 0"}
+{"text": "For a cleaning, we give 194% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 194\n  extra: 150"}
+{"text": "For a hearing aid, we give 286% of the base price.", "answer": "hearing aid:\n  percent: 286\n  extra: 0"}
+{"text": "crown: 200 euros + 311% of the base price", "answer": "crown:\n  percent: 311\n  extra: 200"}
+{"text": "hearing aid: 309% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 309\n  extra: 50"}
+{"text": "cleaning: 50 euros + 400% of the base price", "answer": "cleaning:\n  percent: 400\n  extra: 50"}
+{"text": "For a cleaning, you get 200 euros and 395% of the base price.", "answer": "cleaning:\n  percent: 395\n  extra: 200"}
+{"text": "For a crown, you get 200 euros and 363% of the base price.", "answer": "crown:\n  percent: 363\n  extra: 200"}
+{"text": "hearing aid: 200 euros + 245% of the base price", "answer": "hearing aid:\n  percent: 245\n  extra: 200"}
+{"text": "crown: 150 euros + 278% of the base price", "answer": "crown:\n  percent: 278\n  extra: 150"}
+{"text": "For a crown, we give 213% of the base price and 150 euros more.", "answer": "crown:\n  percent: 213\n  extra: 150"}
+{"text": "For a cleaning, we give 101% of the base price.", "answer": "cleaning:\n  percent: 101\n  extra: 0"}
+{"text": "For a hearing aid, we give 400% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 400\n  extra: 200"}
+{"text": "crown: 150 euros + 355% of the base price", "answer": "crown:\n  percent: 355\n  extra: 150"}
+{"text": "For a cleaning, we give 321% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 321\n  extra: 100"}
+{"text": "For a crown, we give 150% of the base price and 50 euros more.", "answer": "crown:\n  percent: 150\n  extra: 50"}
+{"text": "For a cleaning, you get 100 euros and 312% of the base price.", "answer": "cleaning:\n  percent: 312\n  extra: 100"}
+{"text": "For a crown, you get 150 euros and 333% of the base price.", "answer": "crown:\n  percent: 333\n  extra: 150"}
+{"text": "For a crown, we give 258% of the base price.", "answer": "crown:\n  percent: 258\n  extra: 0"}
+{"text": "For a cleaning, we give 320% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 320\n  extra: 150"}
+{"text": "cleaning: 331% of the base price + 200 euros", "answer": "cleaning:\n  percent: 331\n  extra: 200"}
+{"text": "For a cleaning, we give 386% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 386\n  extra: 200"}
+{"text": "hearing aid: 358% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 358\n  extra: 100"}
+{"text": "For a hearing aid, we give 170% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 170\n  extra: 100"}
+{"text": "For a crown, we give 274% of the base price and 100 euros more.", "answer": "crown:\n  percent: 274\n  extra: 100"}
+{"text": "For a crown, we give 173% of the base price.", "answer": "crown:\n  percent: 173\n  extra: 0"}
+{"text": "cleaning: 166% of the base price + 100 euros", "answer": "cleaning:\n  percent: 166\n  extra: 100"}
+{"text": "For a cleaning, we give 215% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 215\n  extra: 150"}
+{"text": "For a cleaning, we give 363% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 363\n  extra: 100"}
+{"text": "For a crown, we give 315% of the base price and 50 euros more.", "answer": "crown:\n  percent: 315\n  extra: 50"}
+{"text": "crown: 237% of the base price + 100 euros", "answer": "crown:\n  percent: 237\n  extra: 100"}
+{"text": "For a hearing aid, you get 150 euros and 202% of the base price.", "answer": "hearing aid:\n  percent: 202\n  extra: 150"}
+{"text": "For a cleaning, you get 150 euros and 124% of the base price.", "answer": "cleaning:\n  percent: 124\n  extra: 150"}
+{"text": "hearing aid: 250% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 250\n  extra: 150"}
+{"text": "cleaning: 200 euros + 236% of the base price", "answer": "cleaning:\n  percent: 236\n  extra: 200"}
+{"text": "cleaning: 290% of the base price + 100 euros", "answer": "cleaning:\n  percent: 290\n  extra: 100"}
+{"text": "For a crown, we give 110% of the base price and 200 euros more.", "answer": "crown:\n  percent: 110\n  extra: 200"}
+{"text": "hearing aid: 150 euros + 254% of the base price", "answer": "hearing aid:\n  percent: 254\n  extra: 150"}
+{"text": "For a crown, you get 200 euros and 333% of the base price.", "answer": "crown:\n  percent: 333\n  extra: 200"}
+{"text": "crown: 50 euros + 266% of the base price", "answer": "crown:\n  percent: 266\n  extra: 50"}
+{"text": "cleaning: 100 euros + 386% of the base price", "answer": "cleaning:\n  percent: 386\n  extra: 100"}
+{"text": "For a crown, you get 200 euros and 173% of the base price.", "answer": "crown:\n  percent: 173\n  extra: 200"}
+{"text": "For a hearing aid, you get 100 euros and 103% of the base price.", "answer": "hearing aid:\n  percent: 103\n  extra: 100"}
+{"text": "For a crown, we give 104% of the base price and 50 euros more.", "answer": "crown:\n  percent: 104\n  extra: 50"}
+{"text": "hearing aid: 50 euros + 235% of the base price", "answer": "hearing aid:\n  percent: 235\n  extra: 50"}
+{"text": "crown: 100 euros + 326% of the base price", "answer": "crown:\n  percent: 326\n  extra: 100"}
+{"text": "hearing aid: 100 euros + 270% of the base price", "answer": "hearing aid:\n  percent: 270\n  extra: 100"}
+{"text": "For a hearing aid, we give 285% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 285\n  extra: 100"}
+{"text": "hearing aid: 150 euros + 333% of the base price", "answer": "hearing aid:\n  percent: 333\n  extra: 150"}
+{"text": "For a crown, you get 100 euros and 256% of the base price.", "answer": "crown:\n  percent: 256\n  extra: 100"}
+{"text": "cleaning: 380% of the base price", "answer": "cleaning:\n  percent: 380\n  extra: 0"}
+{"text": "For a hearing aid, we give 294% of the base price.", "answer": "hearing aid:\n  percent: 294\n  extra: 0"}
+{"text": "hearing aid: 322% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 322\n  extra: 100"}
+{"text": "For a crown, we give 393% of the base price.", "answer": "crown:\n  percent: 393\n  extra: 0"}
+{"text": "For a crown, we give 224% of the base price and 200 euros more.", "answer": "crown:\n  percent: 224\n  extra: 200"}
+{"text": "For a crown, we give 355% of the base price.", "answer": "crown:\n  percent: 355\n  extra: 0"}
+{"text": "For a hearing aid, we give 214% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 214\n  extra: 150"}
+{"text": "For a hearing aid, we give 300% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 300\n  extra: 50"}
+{"text": "For a crown, we give 314% of the base price.", "answer": "crown:\n  percent: 314\n  extra: 0"}
+{"text": "cleaning: 200 euros + 150% of the base price", "answer": "cleaning:\n  percent: 150\n  extra: 200"}
+{"text": "hearing aid: 150 euros + 397% of the base price", "answer": "hearing aid:\n  percent: 397\n  extra: 150"}
+{"text": "For a crown, we give 364% of the base price.", "answer": "crown:\n  percent: 364\n  extra: 0"}
+{"text": "crown: 285% of the base price + 100 euros", "answer": "crown:\n  percent: 285\n  extra: 100"}
+{"text": "crown: 101% of the base price + 100 euros", "answer": "crown:\n  percent: 101\n  extra: 100"}
+{"text": "hearing aid: 221% of the base price", "answer": "hearing aid:\n  percent: 221\n  extra: 0"}
+{"text": "hearing aid: 100 euros + 389% of the base price", "answer": "hearing aid:\n  percent: 389\n  extra: 100"}
+{"text": "hearing aid: 326% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 326\n  extra: 100"}
+{"text": "For a cleaning, we give 234% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 234\n  extra: 50"}
+{"text": "crown: 100 euros + 267% of the base price", "answer": "crown:\n  percent: 267\n  extra: 100"}
+{"text": "For a cleaning, we give 109% of the base price.", "answer": "cleaning:\n  percent: 109\n  extra: 0"}
+{"text": "For a hearing aid, we give 290% of the base price.", "answer": "hearing aid:\n  percent: 290\n  extra: 0"}
+{"text": "For a hearing aid, we give 102% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 102\n  extra: 50"}
+{"text": "For a crown, we give 312% of the base price and 150 euros more.", "answer": "crown:\n  percent: 312\n  extra: 150"}
+{"text": "For a hearing aid, we give 339% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 339\n  extra: 50"}
+{"text": "crown: 105% of the base price + 100 euros", "answer": "crown:\n  percent: 105\n  extra: 100"}
+{"text": "crown: 358% of the base price", "answer": "crown:\n  percent: 358\n  extra: 0"}
+{"text": "For a crown, you get 150 euros and 204% of the base price.", "answer": "crown:\n  percent: 204\n  extra: 150"}
+{"text": "cleaning: 191% of the base price + 200 euros", "answer": "cleaning:\n  percent: 191\n  extra: 200"}
+{"text": "cleaning: 345% of the base price", "answer": "cleaning:\n  percent: 345\n  extra: 0"}
+{"text": "For a cleaning, we give 148% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 148\n  extra: 150"}
+{"text": "For a hearing aid, you get 150 euros and 327% of the base price.", "answer": "hearing aid:\n  percent: 327\n  extra: 150"}
+{"text": "crown: 150 euros + 246% of the base price", "answer": "crown:\n  percent: 246\n  extra: 150"}
+{"text": "For a hearing aid, you get 200 euros and 106% of the base price.", "answer": "hearing aid:\n  percent: 106\n  extra: 200"}
+{"text": "crown: 200 euros + 155% of the base price", "answer": "crown:\n  percent: 155\n  extra: 200"}
+{"text": "For a hearing aid, we give 226% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 226\n  extra: 200"}
+{"text": "For a hearing aid, we give 133% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 133\n  extra: 200"}
+{"text": "crown: 100 euros + 232% of the base price", "answer": "crown:\n  percent: 232\n  extra: 100"}
+{"text": "crown: 150 euros + 311% of the base price", "answer": "crown:\n  percent: 311\n  extra: 150"}
+{"text": "cleaning: 150 euros + 173% of the base price", "answer": "cleaning:\n  percent: 173\n  extra: 150"}
+{"text": "hearing aid: 200 euros + 272% of the base price", "answer": "hearing aid:\n  percent: 272\n  extra: 200"}
+{"text": "For a hearing aid, we give 254% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 254\n  extra: 150"}
+{"text": "hearing aid: 200 euros + 282% of the base price", "answer": "hearing aid:\n  percent: 282\n  extra: 200"}
+{"text": "crown: 362% of the base price", "answer": "crown:\n  percent: 362\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 386% of the base price.", "answer": "hearing aid:\n  percent: 386\n  extra: 150"}
+{"text": "hearing aid: 118% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 118\n  extra: 50"}
+{"text": "For a hearing aid, you get 150 euros and 196% of the base price.", "answer": "hearing aid:\n  percent: 196\n  extra: 150"}
+{"text": "hearing aid: 50 euros + 294% of the base price", "answer": "hearing aid:\n  percent: 294\n  extra: 50"}
+{"text": "For a crown, we give 336% of the base price and 200 euros more.", "answer": "crown:\n  percent: 336\n  extra: 200"}
+{"text": "For a cleaning, you get 150 euros and 278% of the base price.", "answer": "cleaning:\n  percent: 278\n  extra: 150"}
+{"text": "For a crown, you get 150 euros and 341% of the base price.", "answer": "crown:\n  percent: 341\n  extra: 150"}
+{"text": "For a cleaning, we give 228% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 228\n  extra: 150"}
+{"text": "For a hearing aid, we give 191% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 191\n  extra: 100"}
+{"text": "hearing aid: 200 euros + 114% of the base price", "answer": "hearing aid:\n  percent: 114\n  extra: 200"}
+{"text": "cleaning: 50 euros + 386% of the base price", "answer": "cleaning:\n  percent: 386\n  extra: 50"}
+{"text": "For a cleaning, you get 100 euros and 232% of the base price.", "answer": "cleaning:\n  percent: 232\n  extra: 100"}
+{"text": "For a crown, we give 176% of the base price and 100 euros more.", "answer": "crown:\n  percent: 176\n  extra: 100"}
+{"text": "For a crown, we give 128% of the base price and 150 euros more.", "answer": "crown:\n  percent: 128\n  extra: 150"}
+{"text": "crown: 223% of the base price + 200 euros", "answer": "crown:\n  percent: 223\n  extra: 200"}
+{"text": "hearing aid: 150 euros + 220% of the base price", "answer": "hearing aid:\n  percent: 220\n  extra: 150"}
+{"text": "cleaning: 295% of the base price", "answer": "cleaning:\n  percent: 295\n  extra: 0"}
+{"text": "For a cleaning, you get 50 euros and 157% of the base price.", "answer": "cleaning:\n  percent: 157\n  extra: 50"}
+{"text": "hearing aid: 138% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 138\n  extra: 100"}
+{"text": "For a cleaning, you get 50 euros and 380% of the base price.", "answer": "cleaning:\n  percent: 380\n  extra: 50"}
+{"text": "cleaning: 233% of the base price + 150 euros", "answer": "cleaning:\n  percent: 233\n  extra: 150"}
+{"text": "For a hearing aid, you get 100 euros and 318% of the base price.", "answer": "hearing aid:\n  percent: 318\n  extra: 100"}
+{"text": "For a crown, you get 150 euros and 205% of the base price.", "answer": "crown:\n  percent: 205\n  extra: 150"}
+{"text": "hearing aid: 100 euros + 197% of the base price", "answer": "hearing aid:\n  percent: 197\n  extra: 100"}
+{"text": "crown: 126% of the base price + 50 euros", "answer": "crown:\n  percent: 126\n  extra: 50"}
+{"text": "hearing aid: 100 euros + 118% of the base price", "answer": "hearing aid:\n  percent: 118\n  extra: 100"}
+{"text": "For a hearing aid, you get 200 euros and 246% of the base price.", "answer": "hearing aid:\n  percent: 246\n  extra: 200"}
+{"text": "For a crown, you get 150 euros and 148% of the base price.", "answer": "crown:\n  percent: 148\n  extra: 150"}
+{"text": "For a crown, you get 200 euros and 308% of the base price.", "answer": "crown:\n  percent: 308\n  extra: 200"}
+{"text": "hearing aid: 263% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 263\n  extra: 200"}
+{"text": "For a hearing aid, you get 200 euros and 280% of the base price.", "answer": "hearing aid:\n  percent: 280\n  extra: 200"}
+{"text": "hearing aid: 150 euros + 283% of the base price", "answer": "hearing aid:\n  percent: 283\n  extra: 150"}
+{"text": "For a cleaning, you get 50 euros and 103% of the base price.", "answer": "cleaning:\n  percent: 103\n  extra: 50"}
+{"text": "cleaning: 297% of the base price + 200 euros", "answer": "cleaning:\n  percent: 297\n  extra: 200"}
+{"text": "crown: 50 euros + 138% of the base price", "answer": "crown:\n  percent: 138\n  extra: 50"}
+{"text": "For a crown, we give 134% of the base price and 200 euros more.", "answer": "crown:\n  percent: 134\n  extra: 200"}
+{"text": "hearing aid: 150 euros + 109% of the base price", "answer": "hearing aid:\n  percent: 109\n  extra: 150"}
+{"text": "crown: 130% of the base price + 150 euros", "answer": "crown:\n  percent: 130\n  extra: 150"}
+{"text": "For a crown, we give 270% of the base price and 150 euros more.", "answer": "crown:\n  percent: 270\n  extra: 150"}
+{"text": "For a hearing aid, we give 311% of the base price.", "answer": "hearing aid:\n  percent: 311\n  extra: 0"}
+{"text": "For a cleaning, you get 200 euros and 159% of the base price.", "answer": "cleaning:\n  percent: 159\n  extra: 200"}
+{"text": "hearing aid: 50 euros + 365% of the base price", "answer": "hearing aid:\n  percent: 365\n  extra: 50"}
+{"text": "cleaning: 50 euros + 127% of the base price", "answer": "cleaning:\n  percent: 127\n  extra: 50"}
+{"text": "For a hearing aid, we give 172% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 172\n  extra: 150"}
+{"text": "crown: 304% of the base price + 100 euros", "answer": "crown:\n  percent: 304\n  extra: 100"}
+{"text": "crown: 146% of the base price", "answer": "crown:\n  percent: 146\n  extra: 0"}
+{"text": "crown: 50 euros + 196% of the base price", "answer": "crown:\n  percent: 196\n  extra: 50"}
+{"text": "crown: 366% of the base price + 50 euros", "answer": "crown:\n  percent: 366\n  extra: 50"}
+{"text": "For a crown, we give 269% of the base price and 50 euros more.", "answer": "crown:\n  percent: 269\n  extra: 50"}
+{"text": "For a hearing aid, you get 100 euros and 249% of the base price.", "answer": "hearing aid:\n  percent: 249\n  extra: 100"}
+{"text": "hearing aid: 100 euros + 293% of the base price", "answer": "hearing aid:\n  percent: 293\n  extra: 100"}
+{"text": "hearing aid: 200 euros + 338% of the base price", "answer": "hearing aid:\n  percent: 338\n  extra: 200"}
+{"text": "cleaning: 150% of the base price + 200 euros", "answer": "cleaning:\n  percent: 150\n  extra: 200"}
+{"text": "cleaning: 150 euros + 222% of the base price", "answer": "cleaning:\n  percent: 222\n  extra: 150"}
+{"text": "hearing aid: 204% of the base price", "answer": "hearing aid:\n  percent: 204\n  extra: 0"}
+{"text": "For a crown, we give 174% of the base price.", "answer": "crown:\n  percent: 174\n  extra: 0"}
+{"text": "For a cleaning, you get 100 euros and 260% of the base price.", "answer": "cleaning:\n  percent: 260\n  extra: 100"}
+{"text": "hearing aid: 364% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 364\n  extra: 100"}
+{"text": "For a cleaning, we give 377% of the base price.", "answer": "cleaning:\n  percent: 377\n  extra: 0"}
+{"text": "hearing aid: 162% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 162\n  extra: 200"}
+{"text": "crown: 297% of the base price", "answer": "crown:\n  percent: 297\n  extra: 0"}
+{"text": "hearing aid: 157% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 157\n  extra: 200"}
+{"text": "For a cleaning, you get 150 euros and 388% of the base price.", "answer": "cleaning:\n  percent: 388\n  extra: 150"}
+{"text": "hearing aid: 150 euros + 204% of the base price", "answer": "hearing aid:\n  percent: 204\n  extra: 150"}
+{"text": "hearing aid: 346% of the base price", "answer": "hearing aid:\n  percent: 346\n  extra: 0"}
+{"text": "crown: 124% of the base price + 150 euros", "answer": "crown:\n  percent: 124\n  extra: 150"}
+{"text": "For a hearing aid, we give 381% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 381\n  extra: 100"}
+{"text": "crown: 100 euros + 219% of the base price", "answer": "crown:\n  percent: 219\n  extra: 100"}
+{"text": "For a crown, we give 158% of the base price and 50 euros more.", "answer": "crown:\n  percent: 158\n  extra: 50"}
+{"text": "For a crown, you get 50 euros and 210% of the base price.", "answer": "crown:\n  percent: 210\n  extra: 50"}
+{"text": "For a crown, we give 159% of the base price.", "answer": "crown:\n  percent: 159\n  extra: 0"}
+{"text": "For a cleaning, we give 108% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 108\n  extra: 200"}
+{"text": "crown: 150 euros + 134% of the base price", "answer": "crown:\n  percent: 134\n  extra: 150"}
+{"text": "For a cleaning, you get 150 euros and 314% of the base price.", "answer": "cleaning:\n  percent: 314\n  extra: 150"}
+{"text": "For a hearing aid, you get 50 euros and 231% of the base price.", "answer": "hearing aid:\n  percent: 231\n  extra: 50"}
+{"text": "hearing aid: 101% of the base price", "answer": "hearing aid:\n  percent: 101\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 271% of the base price.", "answer": "hearing aid:\n  percent: 271\n  extra: 150"}
+{"text": "hearing aid: 100 euros + 128% of the base price", "answer": "hearing aid:\n  percent: 128\n  extra: 100"}
+{"text": "For a hearing aid, you get 150 euros and 122% of the base price.", "answer": "hearing aid:\n  percent: 122\n  extra: 150"}
+{"text": "For a cleaning, we give 328% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 328\n  extra: 100"}
+{"text": "For a hearing aid, we give 132% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 132\n  extra: 100"}
+{"text": "hearing aid: 179% of the base price", "answer": "hearing aid:\n  percent: 179\n  extra: 0"}
+{"text": "cleaning: 360% of the base price + 50 euros", "answer": "cleaning:\n  percent: 360\n  extra: 50"}
+{"text": "For a cleaning, we give 318% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 318\n  extra: 200"}
+{"text": "crown: 344% of the base price + 100 euros", "answer": "crown:\n  percent: 344\n  extra: 100"}
+{"text": "For a crown, we give 350% of the base price and 200 euros more.", "answer": "crown:\n  percent: 350\n  extra: 200"}
+{"text": "hearing aid: 330% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 330\n  extra: 50"}
+{"text": "crown: 152% of the base price + 50 euros", "answer": "crown:\n  percent: 152\n  extra: 50"}
+{"text": "cleaning: 159% of the base price", "answer": "cleaning:\n  percent: 159\n  extra: 0"}
+{"text": "hearing aid: 362% of the base price", "answer": "hearing aid:\n  percent: 362\n  extra: 0"}
+{"text": "cleaning: 367% of the base price", "answer": "cleaning:\n  percent: 367\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 195% of the base price.", "answer": "hearing aid:\n  percent: 195\n  extra: 150"}
+{"text": "crown: 50 euros + 321% of the base price", "answer": "crown:\n  percent: 321\n  extra: 50"}
+{"text": "hearing aid: 200 euros + 159% of the base price", "answer": "hearing aid:\n  percent: 159\n  extra: 200"}
+{"text": "For a hearing aid, we give 291% of the base price.", "answer": "hearing aid:\n  percent: 291\n  extra: 0"}
+{"text": "crown: 272% of the base price", "answer": "crown:\n  percent: 272\n  extra: 0"}
+{"text": "For a crown, you get 200 euros and 306% of the base price.", "answer": "crown:\n  percent: 306\n  extra: 200"}
+{"text": "crown: 200 euros + 250% of the base price", "answer": "crown:\n  percent: 250\n  extra: 200"}
+{"text": "For a hearing aid, we give 300% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 300\n  extra: 200"}
+{"text": "cleaning: 150 euros + 199% of the base price", "answer": "cleaning:\n  percent: 199\n  extra: 150"}
+{"text": "crown: 315% of the base price", "answer": "crown:\n  percent: 315\n  extra: 0"}
+{"text": "For a crown, you get 100 euros and 150% of the base price.", "answer": "crown:\n  percent: 150\n  extra: 100"}
+{"text": "crown: 150 euros + 204% of the base price", "answer": "crown:\n  percent: 204\n  extra: 150"}
+{"text": "For a cleaning, you get 150 euros and 183% of the base price.", "answer": "cleaning:\n  percent: 183\n  extra: 150"}
+{"text": "cleaning: 154% of the base price + 150 euros", "answer": "cleaning:\n  percent: 154\n  extra: 150"}
+{"text": "cleaning: 253% of the base price + 100 euros", "answer": "cleaning:\n  percent: 253\n  extra: 100"}
+{"text": "For a hearing aid, you get 50 euros and 153% of the base price.", "answer": "hearing aid:\n  percent: 153\n  extra: 50"}
+{"text": "For a hearing aid, we give 371% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 371\n  extra: 100"}
+{"text": "cleaning: 195% of the base price + 150 euros", "answer": "cleaning:\n  percent: 195\n  extra: 150"}
+{"text": "cleaning: 142% of the base price", "answer": "cleaning:\n  percent: 142\n  extra: 0"}
+{"text": "For a crown, you get 100 euros and 324% of the base price.", "answer": "crown:\n  percent: 324\n  extra: 100"}
+{"text": "cleaning: 253% of the base price + 200 euros", "answer": "cleaning:\n  percent: 253\n  extra: 200"}
+{"text": "cleaning: 200 euros + 227% of the base price", "answer": "cleaning:\n  percent: 227\n  extra: 200"}
+{"text": "crown: 359% of the base price + 200 euros", "answer": "crown:\n  percent: 359\n  extra: 200"}
+{"text": "cleaning: 128% of the base price + 150 euros", "answer": "cleaning:\n  percent: 128\n  extra: 150"}
+{"text": "For a cleaning, we give 123% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 123\n  extra: 50"}
+{"text": "For a hearing aid, we give 114% of the base price.", "answer": "hearing aid:\n  percent: 114\n  extra: 0"}
+{"text": "For a cleaning, we give 120% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 120\n  extra: 150"}
+{"text": "cleaning: 342% of the base price + 50 euros", "answer": "cleaning:\n  percent: 342\n  extra: 50"}
+{"text": "hearing aid: 287% of the base price", "answer": "hearing aid:\n  percent: 287\n  extra: 0"}
+{"text": "hearing aid: 50 euros + 227% of the base price", "answer": "hearing aid:\n  percent: 227\n  extra: 50"}
+{"text": "crown: 302% of the base price + 200 euros", "answer": "crown:\n  percent: 302\n  extra: 200"}
+{"text": "crown: 222% of the base price + 200 euros", "answer": "crown:\n  percent: 222\n  extra: 200"}
+{"text": "crown: 373% of the base price", "answer": "crown:\n  percent: 373\n  extra: 0"}
+{"text": "For a cleaning, we give 194% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 194\n  extra: 100"}
+{"text": "hearing aid: 218% of the base price", "answer": "hearing aid:\n  percent: 218\n  extra: 0"}
+{"text": "hearing aid: 387% of the base price", "answer": "hearing aid:\n  percent: 387\n  extra: 0"}
+{"text": "For a cleaning, you get 150 euros and 344% of the base price.", "answer": "cleaning:\n  percent: 344\n  extra: 150"}
+{"text": "For a cleaning, we give 375% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 375\n  extra: 50"}
+{"text": "For a cleaning, we give 295% of the base price.", "answer": "cleaning:\n  percent: 295\n  extra: 0"}
+{"text": "cleaning: 150 euros + 389% of the base price", "answer": "cleaning:\n  percent: 389\n  extra: 150"}
+{"text": "crown: 206% of the base price + 100 euros", "answer": "crown:\n  percent: 206\n  extra: 100"}
+{"text": "cleaning: 213% of the base price + 150 euros", "answer": "cleaning:\n  percent: 213\n  extra: 150"}
+{"text": "For a crown, we give 395% of the base price and 100 euros more.", "answer": "crown:\n  percent: 395\n  extra: 100"}
+{"text": "cleaning: 50 euros + 207% of the base price", "answer": "cleaning:\n  percent: 207\n  extra: 50"}
+{"text": "For a cleaning, you get 50 euros and 277% of the base price.", "answer": "cleaning:\n  percent: 277\n  extra: 50"}
+{"text": "crown: 150 euros + 277% of the base price", "answer": "crown:\n  percent: 277\n  extra: 150"}
+{"text": "cleaning: 200 euros + 214% of the base price", "answer": "cleaning:\n  percent: 214\n  extra: 200"}
+{"text": "For a hearing aid, you get 200 euros and 259% of the base price.", "answer": "hearing aid:\n  percent: 259\n  extra: 200"}
+{"text": "For a crown, you get 200 euros and 306% of the base price.", "answer": "crown:\n  percent: 306\n  extra: 200"}
+{"text": "hearing aid: 150 euros + 228% of the base price", "answer": "hearing aid:\n  percent: 228\n  extra: 150"}
+{"text": "hearing aid: 200 euros + 376% of the base price", "answer": "hearing aid:\n  percent: 376\n  extra: 200"}
+{"text": "crown: 200 euros + 329% of the base price", "answer": "crown:\n  percent: 329\n  extra: 200"}
+{"text": "For a crown, we give 243% of the base price.", "answer": "crown:\n  percent: 243\n  extra: 0"}
+{"text": "For a hearing aid, you get 100 euros and 186% of the base price.", "answer": "hearing aid:\n  percent: 186\n  extra: 100"}
+{"text": "cleaning: 235% of the base price + 200 euros", "answer": "cleaning:\n  percent: 235\n  extra: 200"}
+{"text": "For a cleaning, we give 365% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 365\n  extra: 200"}
+{"text": "For a crown, we give 365% of the base price and 50 euros more.", "answer": "crown:\n  percent: 365\n  extra: 50"}
+{"text": "crown: 366% of the base price", "answer": "crown:\n  percent: 366\n  extra: 0"}
+{"text": "cleaning: 150 euros + 379% of the base price", "answer": "cleaning:\n  percent: 379\n  extra: 150"}
+{"text": "hearing aid: 260% of the base price", "answer": "hearing aid:\n  percent: 260\n  extra: 0"}
+{"text": "hearing aid: 217% of the base price", "answer": "hearing aid:\n  percent: 217\n  extra: 0"}
+{"text": "cleaning: 200 euros + 242% of the base price", "answer": "cleaning:\n  percent: 242\n  extra: 200"}
+{"text": "cleaning: 109% of the base price + 150 euros", "answer": "cleaning:\n  percent: 109\n  extra: 150"}
+{"text": "hearing aid: 205% of the base price", "answer": "hearing aid:\n  percent: 205\n  extra: 0"}
+{"text": "crown: 200 euros + 315% of the base price", "answer": "crown:\n  percent: 315\n  extra: 200"}
+{"text": "For a hearing aid, you get 150 euros and 363% of the base price.", "answer": "hearing aid:\n  percent: 363\n  extra: 150"}
+{"text": "For a crown, you get 150 euros and 109% of the base price.", "answer": "crown:\n  percent: 109\n  extra: 150"}
+{"text": "hearing aid: 363% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 363\n  extra: 200"}
+{"text": "For a hearing aid, we give 208% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 208\n  extra: 150"}
+{"text": "For a crown, you get 200 euros and 393% of the base price.", "answer": "crown:\n  percent: 393\n  extra: 200"}
+{"text": "hearing aid: 200 euros + 384% of the base price", "answer": "hearing aid:\n  percent: 384\n  extra: 200"}
+{"text": "crown: 264% of the base price + 150 euros", "answer": "crown:\n  percent: 264\n  extra: 150"}
+{"text": "cleaning: 100 euros + 374% of the base price", "answer": "cleaning:\n  percent: 374\n  extra: 100"}
+{"text": "hearing aid: 281% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 281\n  extra: 100"}
+{"text": "cleaning: 124% of the base price + 200 euros", "answer": "cleaning:\n  percent: 124\n  extra: 200"}
+{"text": "hearing aid: 200 euros + 363% of the base price", "answer": "hearing aid:\n  percent: 363\n  extra: 200"}
+{"text": "hearing aid: 100 euros + 236% of the base price", "answer": "hearing aid:\n  percent: 236\n  extra: 100"}
+{"text": "cleaning: 161% of the base price + 150 euros", "answer": "cleaning:\n  percent: 161\n  extra: 150"}
+{"text": "cleaning: 50 euros + 259% of the base price", "answer": "cleaning:\n  percent: 259\n  extra: 50"}
+{"text": "For a hearing aid, you get 100 euros and 274% of the base price.", "answer": "hearing aid:\n  percent: 274\n  extra: 100"}
+{"text": "crown: 147% of the base price", "answer": "crown:\n  percent: 147\n  extra: 0"}
+{"text": "For a crown, we give 264% of the base price and 200 euros more.", "answer": "crown:\n  percent: 264\n  extra: 200"}
+{"text": "cleaning: 150 euros + 142% of the base price", "answer": "cleaning:\n  percent: 142\n  extra: 150"}
+{"text": "For a hearing aid, we give 138% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 138\n  extra: 50"}
+{"text": "For a crown, we give 314% of the base price and 150 euros more.", "answer": "crown:\n  percent: 314\n  extra: 150"}
+{"text": "For a crown, we give 247% of the base price and 150 euros more.", "answer": "crown:\n  percent: 247\n  extra: 150"}
+{"text": "For a cleaning, we give 350% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 350\n  extra: 50"}
+{"text": "crown: 200 euros + 321% of the base price", "answer": "crown:\n  percent: 321\n  extra: 200"}
+{"text": "For a cleaning, we give 122% of the base price.", "answer": "cleaning:\n  percent: 122\n  extra: 0"}
+{"text": "hearing aid: 380% of the base price", "answer": "hearing aid:\n  percent: 380\n  extra: 0"}
+{"text": "For a hearing aid, you get 100 euros and 345% of the base price.", "answer": "hearing aid:\n  percent: 345\n  extra: 100"}
+{"text": "cleaning: 150 euros + 285% of the base price", "answer": "cleaning:\n  percent: 285\n  extra: 150"}
+{"text": "cleaning: 399% of the base price + 150 euros", "answer": "cleaning:\n  percent: 399\n  extra: 150"}
+{"text": "For a cleaning, you get 200 euros and 309% of the base price.", "answer": "cleaning:\n  percent: 309\n  extra: 200"}
+{"text": "For a hearing aid, we give 335% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 335\n  extra: 100"}
+{"text": "crown: 114% of the base price + 150 euros", "answer": "crown:\n  percent: 114\n  extra: 150"}
+{"text": "crown: 150 euros + 380% of the base price", "answer": "crown:\n  percent: 380\n  extra: 150"}
+{"text": "For a cleaning, you get 100 euros and 392% of the base price.", "answer": "cleaning:\n  percent: 392\n  extra: 100"}
+{"text": "For a hearing aid, we give 294% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 294\n  extra: 150"}
+{"text": "For a hearing aid, we give 333% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 333\n  extra: 200"}
+{"text": "For a cleaning, we give 247% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 247\n  extra: 200"}
+{"text": "For a crown, we give 277% of the base price and 200 euros more.", "answer": "crown:\n  percent: 277\n  extra: 200"}
+{"text": "crown: 200 euros + 263% of the base price", "answer": "crown:\n  percent: 263\n  extra: 200"}
+{"text": "crown: 142% of the base price", "answer": "crown:\n  percent: 142\n  extra: 0"}
+{"text": "For a hearing aid, we give 371% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 371\n  extra: 50"}
+{"text": "hearing aid: 200 euros + 342% of the base price", "answer": "hearing aid:\n  percent: 342\n  extra: 200"}
+{"text": "crown: 50 euros + 312% of the base price", "answer": "crown:\n  percent: 312\n  extra: 50"}
+{"text": "cleaning: 50 euros + 312% of the base price", "answer": "cleaning:\n  percent: 312\n  extra: 50"}
+{"text": "For a cleaning, we give 216% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 216\n  extra: 50"}
+{"text": "For a cleaning, we give 262% of the base price.", "answer": "cleaning:\n  percent: 262\n  extra: 0"}
+{"text": "For a cleaning, we give 302% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 302\n  extra: 200"}
+{"text": "For a cleaning, we give 340% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 340\n  extra: 50"}
+{"text": "For a hearing aid, we give 245% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 245\n  extra: 150"}
+{"text": "crown: 136% of the base price + 100 euros", "answer": "crown:\n  percent: 136\n  extra: 100"}
+{"text": "For a crown, we give 316% of the base price and 100 euros more.", "answer": "crown:\n  percent: 316\n  extra: 100"}
+{"text": "hearing aid: 136% of the base price", "answer": "hearing aid:\n  percent: 136\n  extra: 0"}
+{"text": "crown: 150 euros + 386% of the base price", "answer": "crown:\n  percent: 386\n  extra: 150"}
+{"text": "For a crown, we give 184% of the base price.", "answer": "crown:\n  percent: 184\n  extra: 0"}
+{"text": "For a crown, we give 174% of the base price and 50 euros more.", "answer": "crown:\n  percent: 174\n  extra: 50"}
+{"text": "hearing aid: 150 euros + 194% of the base price", "answer": "hearing aid:\n  percent: 194\n  extra: 150"}
+{"text": "crown: 261% of the base price + 50 euros", "answer": "crown:\n  percent: 261\n  extra: 50"}
+{"text": "cleaning: 50 euros + 237% of the base price", "answer": "cleaning:\n  percent: 237\n  extra: 50"}
+{"text": "cleaning: 377% of the base price", "answer": "cleaning:\n  percent: 377\n  extra: 0"}
+{"text": "For a cleaning, we give 276% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 276\n  extra: 200"}
+{"text": "For a hearing aid, you get 50 euros and 136% of the base price.", "answer": "hearing aid:\n  percent: 136\n  extra: 50"}
+{"text": "hearing aid: 305% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 305\n  extra: 150"}
+{"text": "For a cleaning, you get 150 euros and 140% of the base price.", "answer": "cleaning:\n  percent: 140\n  extra: 150"}
+{"text": "For a cleaning, you get 100 euros and 116% of the base price.", "answer": "cleaning:\n  percent: 116\n  extra: 100"}
+{"text": "hearing aid: 105% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 105\n  extra: 100"}
+{"text": "For a crown, we give 354% of the base price and 150 euros more.", "answer": "crown:\n  percent: 354\n  extra: 150"}
+{"text": "hearing aid: 131% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 131\n  extra: 200"}
+{"text": "For a hearing aid, we give 155% of the base price and 100 euros more.", "answer": "hearing aid:\n  percent: 155\n  extra: 100"}
+{"text": "For a hearing aid, you get 200 euros and 360% of the base price.", "answer": "hearing aid:\n  percent: 360\n  extra: 200"}
+{"text": "crown: 165% of the base price + 100 euros", "answer": "crown:\n  percent: 165\n  extra: 100"}
+{"text": "For a hearing aid, you get 50 euros and 296% of the base price.", "answer": "hearing aid:\n  percent: 296\n  extra: 50"}
+{"text": "crown: 200 euros + 397% of the base price", "answer": "crown:\n  percent: 397\n  extra: 200"}
+{"text": "For a cleaning, we give 181% of the base price.", "answer": "cleaning:\n  percent: 181\n  extra: 0"}
+{"text": "crown: 363% of the base price + 200 euros", "answer": "crown:\n  percent: 363\n  extra: 200"}
+{"text": "cleaning: 150 euros + 310% of the base price", "answer": "cleaning:\n  percent: 310\n  extra: 150"}
+{"text": "crown: 166% of the base price", "answer": "crown:\n  percent: 166\n  extra: 0"}
+{"text": "For a crown, we give 283% of the base price.", "answer": "crown:\n  percent: 283\n  extra: 0"}
+{"text": "crown: 201% of the base price + 50 euros", "answer": "crown:\n  percent: 201\n  extra: 50"}
+{"text": "For a cleaning, we give 115% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 115\n  extra: 200"}
+{"text": "crown: 264% of the base price", "answer": "crown:\n  percent: 264\n  extra: 0"}
+{"text": "crown: 344% of the base price", "answer": "crown:\n  percent: 344\n  extra: 0"}
+{"text": "For a crown, you get 50 euros and 262% of the base price.", "answer": "crown:\n  percent: 262\n  extra: 50"}
+{"text": "For a crown, we give 230% of the base price and 100 euros more.", "answer": "crown:\n  percent: 230\n  extra: 100"}
+{"text": "crown: 363% of the base price + 200 euros", "answer": "crown:\n  percent: 363\n  extra: 200"}
+{"text": "For a cleaning, we give 192% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 192\n  extra: 200"}
+{"text": "cleaning: 150 euros + 360% of the base price", "answer": "cleaning:\n  percent: 360\n  extra: 150"}
+{"text": "For a crown, you get 100 euros and 249% of the base price.", "answer": "crown:\n  percent: 249\n  extra: 100"}
+{"text": "hearing aid: 154% of the base price", "answer": "hearing aid:\n  percent: 154\n  extra: 0"}
+{"text": "For a cleaning, we give 120% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 120\n  extra: 50"}
+{"text": "For a cleaning, you get 100 euros and 242% of the base price.", "answer": "cleaning:\n  percent: 242\n  extra: 100"}
+{"text": "For a hearing aid, we give 301% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 301\n  extra: 50"}
+{"text": "For a cleaning, we give 170% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 170\n  extra: 100"}
+{"text": "For a cleaning, we give 158% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 158\n  extra: 50"}
+{"text": "For a crown, we give 364% of the base price and 100 euros more.", "answer": "crown:\n  percent: 364\n  extra: 100"}
+{"text": "hearing aid: 200 euros + 374% of the base price", "answer": "hearing aid:\n  percent: 374\n  extra: 200"}
+{"text": "For a crown, we give 269% of the base price and 200 euros more.", "answer": "crown:\n  percent: 269\n  extra: 200"}
+{"text": "hearing aid: 100 euros + 109% of the base price", "answer": "hearing aid:\n  percent: 109\n  extra: 100"}
+{"text": "For a hearing aid, we give 222% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 222\n  extra: 50"}
+{"text": "For a crown, we give 149% of the base price.", "answer": "crown:\n  percent: 149\n  extra: 0"}
+{"text": "For a cleaning, you get 200 euros and 243% of the base price.", "answer": "cleaning:\n  percent: 243\n  extra: 200"}
+{"text": "crown: 50 euros + 271% of the base price", "answer": "crown:\n  percent: 271\n  extra: 50"}
+{"text": "cleaning: 169% of the base price + 50 euros", "answer": "cleaning:\n  percent: 169\n  extra: 50"}
+{"text": "For a cleaning, we give 124% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 124\n  extra: 150"}
+{"text": "For a cleaning, you get 200 euros and 138% of the base price.", "answer": "cleaning:\n  percent: 138\n  extra: 200"}
+{"text": "For a hearing aid, we give 142% of the base price.", "answer": "hearing aid:\n  percent: 142\n  extra: 0"}
+{"text": "For a crown, we give 383% of the base price and 50 euros more.", "answer": "crown:\n  percent: 383\n  extra: 50"}
+{"text": "cleaning: 138% of the base price + 50 euros", "answer": "cleaning:\n  percent: 138\n  extra: 50"}
+{"text": "For a crown, you get 50 euros and 341% of the base price.", "answer": "crown:\n  percent: 341\n  extra: 50"}
+{"text": "crown: 373% of the base price + 150 euros", "answer": "crown:\n  percent: 373\n  extra: 150"}
+{"text": "For a cleaning, we give 244% of the base price.", "answer": "cleaning:\n  percent: 244\n  extra: 0"}
+{"text": "crown: 143% of the base price + 150 euros", "answer": "crown:\n  percent: 143\n  extra: 150"}
+{"text": "crown: 150 euros + 312% of the base price", "answer": "crown:\n  percent: 312\n  extra: 150"}
+{"text": "For a hearing aid, you get 50 euros and 244% of the base price.", "answer": "hearing aid:\n  percent: 244\n  extra: 50"}
+{"text": "hearing aid: 238% of the base price", "answer": "hearing aid:\n  percent: 238\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 148% of the base price.", "answer": "hearing aid:\n  percent: 148\n  extra: 150"}
+{"text": "For a crown, we give 170% of the base price and 100 euros more.", "answer": "crown:\n  percent: 170\n  extra: 100"}
+{"text": "cleaning: 150 euros + 155% of the base price", "answer": "cleaning:\n  percent: 155\n  extra: 150"}
+{"text": "For a hearing aid, we give 138% of the base price.", "answer": "hearing aid:\n  percent: 138\n  extra: 0"}
+{"text": "For a hearing aid, you get 50 euros and 206% of the base price.", "answer": "hearing aid:\n  percent: 206\n  extra: 50"}
+{"text": "For a cleaning, you get 150 euros and 251% of the base price.", "answer": "cleaning:\n  percent: 251\n  extra: 150"}
+{"text": "hearing aid: 349% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 349\n  extra: 150"}
+{"text": "For a hearing aid, you get 150 euros and 194% of the base price.", "answer": "hearing aid:\n  percent: 194\n  extra: 150"}
+{"text": "crown: 327% of the base price + 50 euros", "answer": "crown:\n  percent: 327\n  extra: 50"}
+{"text": "crown: 200 euros + 361% of the base price", "answer": "crown:\n  percent: 361\n  extra: 200"}
+{"text": "cleaning: 331% of the base price + 50 euros", "answer": "cleaning:\n  percent: 331\n  extra: 50"}
+{"text": "cleaning: 150 euros + 350% of the base price", "answer": "cleaning:\n  percent: 350\n  extra: 150"}
+{"text": "For a cleaning, you get 50 euros and 232% of the base price.", "answer": "cleaning:\n  percent: 232\n  extra: 50"}
+{"text": "cleaning: 150 euros + 249% of the base price", "answer": "cleaning:\n  percent: 249\n  extra: 150"}
+{"text": "hearing aid: 100 euros + 323% of the base price", "answer": "hearing aid:\n  percent: 323\n  extra: 100"}
+{"text": "For a hearing aid, we give 101% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 101\n  extra: 200"}
+{"text": "cleaning: 137% of the base price + 200 euros", "answer": "cleaning:\n  percent: 137\n  extra: 200"}
+{"text": "For a hearing aid, you get 50 euros and 116% of the base price.", "answer": "hearing aid:\n  percent: 116\n  extra: 50"}
+{"text": "crown: 200 euros + 319% of the base price", "answer": "crown:\n  percent: 319\n  extra: 200"}
+{"text": "hearing aid: 200 euros + 322% of the base price", "answer": "hearing aid:\n  percent: 322\n  extra: 200"}
+{"text": "For a crown, we give 254% of the base price and 50 euros more.", "answer": "crown:\n  percent: 254\n  extra: 50"}
+{"text": "cleaning: 288% of the base price + 50 euros", "answer": "cleaning:\n  percent: 288\n  extra: 50"}
+{"text": "crown: 150 euros + 293% of the base price", "answer": "crown:\n  percent: 293\n  extra: 150"}
+{"text": "For a hearing aid, we give 302% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 302\n  extra: 150"}
+{"text": "crown: 148% of the base price + 200 euros", "answer": "crown:\n  percent: 148\n  extra: 200"}
+{"text": "For a crown, we give 294% of the base price and 200 euros more.", "answer": "crown:\n  percent: 294\n  extra: 200"}
+{"text": "For a crown, we give 358% of the base price and 100 euros more.", "answer": "crown:\n  percent: 358\n  extra: 100"}
+{"text": "hearing aid: 245% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 245\n  extra: 50"}
+{"text": "hearing aid: 50 euros + 268% of the base price", "answer": "hearing aid:\n  percent: 268\n  extra: 50"}
+{"text": "crown: 50 euros + 215% of the base price", "answer": "crown:\n  percent: 215\n  extra: 50"}
+{"text": "For a hearing aid, we give 322% of the base price.", "answer": "hearing aid:\n  percent: 322\n  extra: 0"}
+{"text": "For a crown, we give 230% of the base price and 200 euros more.", "answer": "crown:\n  percent: 230\n  extra: 200"}
+{"text": "For a hearing aid, you get 50 euros and 118% of the base price.", "answer": "hearing aid:\n  percent: 118\n  extra: 50"}
+{"text": "hearing aid: 368% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 368\n  extra: 200"}
+{"text": "hearing aid: 50 euros + 380% of the base price", "answer": "hearing aid:\n  percent: 380\n  extra: 50"}
+{"text": "For a hearing aid, we give 205% of the base price.", "answer": "hearing aid:\n  percent: 205\n  extra: 0"}
+{"text": "crown: 150 euros + 250% of the base price", "answer": "crown:\n  percent: 250\n  extra: 150"}
+{"text": "crown: 200 euros + 280% of the base price", "answer": "crown:\n  percent: 280\n  extra: 200"}
+{"text": "For a hearing aid, you get 200 euros and 352% of the base price.", "answer": "hearing aid:\n  percent: 352\n  extra: 200"}
+{"text": "hearing aid: 50 euros + 181% of the base price", "answer": "hearing aid:\n  percent: 181\n  extra: 50"}
+{"text": "For a cleaning, you get 100 euros and 133% of the base price.", "answer": "cleaning:\n  percent: 133\n  extra: 100"}
+{"text": "For a hearing aid, we give 256% of the base price.", "answer": "hearing aid:\n  percent: 256\n  extra: 0"}
+{"text": "crown: 50 euros + 132% of the base price", "answer": "crown:\n  percent: 132\n  extra: 50"}
+{"text": "For a cleaning, we give 355% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 355\n  extra: 150"}
+{"text": "cleaning: 200 euros + 340% of the base price", "answer": "cleaning:\n  percent: 340\n  extra: 200"}
+{"text": "For a crown, you get 50 euros and 296% of the base price.", "answer": "crown:\n  percent: 296\n  extra: 50"}
+{"text": "crown: 267% of the base price", "answer": "crown:\n  percent: 267\n  extra: 0"}
+{"text": "For a cleaning, you get 150 euros and 341% of the base price.", "answer": "cleaning:\n  percent: 341\n  extra: 150"}
+{"text": "For a hearing aid, we give 102% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 102\n  extra: 50"}
+{"text": "cleaning: 200 euros + 302% of the base price", "answer": "cleaning:\n  percent: 302\n  extra: 200"}
+{"text": "For a crown, we give 334% of the base price and 150 euros more.", "answer": "crown:\n  percent: 334\n  extra: 150"}
+{"text": "For a crown, we give 297% of the base price and 100 euros more.", "answer": "crown:\n  percent: 297\n  extra: 100"}
+{"text": "For a hearing aid, we give 284% of the base price.", "answer": "hearing aid:\n  percent: 284\n  extra: 0"}
+{"text": "For a hearing aid, we give 388% of the base price.", "answer": "hearing aid:\n  percent: 388\n  extra: 0"}
+{"text": "cleaning: 251% of the base price + 200 euros", "answer": "cleaning:\n  percent: 251\n  extra: 200"}
+{"text": "For a cleaning, we give 329% of the base price.", "answer": "cleaning:\n  percent: 329\n  extra: 0"}
+{"text": "hearing aid: 150 euros + 342% of the base price", "answer": "hearing aid:\n  percent: 342\n  extra: 150"}
+{"text": "cleaning: 150 euros + 251% of the base price", "answer": "cleaning:\n  percent: 251\n  extra: 150"}
+{"text": "For a cleaning, we give 150% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 150\n  extra: 100"}
+{"text": "cleaning: 107% of the base price + 200 euros", "answer": "cleaning:\n  percent: 107\n  extra: 200"}
+{"text": "For a cleaning, we give 181% of the base price.", "answer": "cleaning:\n  percent: 181\n  extra: 0"}
+{"text": "For a crown, we give 286% of the base price and 200 euros more.", "answer": "crown:\n  percent: 286\n  extra: 200"}
+{"text": "For a crown, you get 50 euros and 224% of the base price.", "answer": "crown:\n  percent: 224\n  extra: 50"}
+{"text": "crown: 150 euros + 263% of the base price", "answer": "crown:\n  percent: 263\n  extra: 150"}
+{"text": "crown: 100 euros + 204% of the base price", "answer": "crown:\n  percent: 204\n  extra: 100"}
+{"text": "For a hearing aid, you get 150 euros and 370% of the base price.", "answer": "hearing aid:\n  percent: 370\n  extra: 150"}
+{"text": "For a cleaning, we give 123% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 123\n  extra: 50"}
+{"text": "For a hearing aid, you get 150 euros and 358% of the base price.", "answer": "hearing aid:\n  percent: 358\n  extra: 150"}
+{"text": "crown: 150 euros + 262% of the base price", "answer": "crown:\n  percent: 262\n  extra: 150"}
+{"text": "cleaning: 100 euros + 246% of the base price", "answer": "cleaning:\n  percent: 246\n  extra: 100"}
+{"text": "cleaning: 100 euros + 321% of the base price", "answer": "cleaning:\n  percent: 321\n  extra: 100"}
+{"text": "For a cleaning, you get 200 euros and 212% of the base price.", "answer": "cleaning:\n  percent: 212\n  extra: 200"}
+{"text": "For a cleaning, you get 150 euros and 359% of the base price.", "answer": "cleaning:\n  percent: 359\n  extra: 150"}
+{"text": "hearing aid: 50 euros + 117% of the base price", "answer": "hearing aid:\n  percent: 117\n  extra: 50"}
+{"text": "crown: 330% of the base price + 100 euros", "answer": "crown:\n  percent: 330\n  extra: 100"}
+{"text": "hearing aid: 100 euros + 272% of the base price", "answer": "hearing aid:\n  percent: 272\n  extra: 100"}
+{"text": "For a crown, we give 370% of the base price and 200 euros more.", "answer": "crown:\n  percent: 370\n  extra: 200"}
+{"text": "cleaning: 150 euros + 149% of the base price", "answer": "cleaning:\n  percent: 149\n  extra: 150"}
+{"text": "crown: 200 euros + 208% of the base price", "answer": "crown:\n  percent: 208\n  extra: 200"}
+{"text": "For a cleaning, you get 150 euros and 191% of the base price.", "answer": "cleaning:\n  percent: 191\n  extra: 150"}
+{"text": "crown: 146% of the base price", "answer": "crown:\n  percent: 146\n  extra: 0"}
+{"text": "hearing aid: 324% of the base price", "answer": "hearing aid:\n  percent: 324\n  extra: 0"}
+{"text": "crown: 100 euros + 161% of the base price", "answer": "crown:\n  percent: 161\n  extra: 100"}
+{"text": "For a crown, we give 211% of the base price and 100 euros more.", "answer": "crown:\n  percent: 211\n  extra: 100"}
+{"text": "For a cleaning, we give 382% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 382\n  extra: 200"}
+{"text": "For a hearing aid, we give 120% of the base price and 150 euros more.", "answer": "hearing aid:\n  percent: 120\n  extra: 150"}
+{"text": "crown: 50 euros + 399% of the base price", "answer": "crown:\n  percent: 399\n  extra: 50"}
+{"text": "For a cleaning, you get 50 euros and 209% of the base price.", "answer": "cleaning:\n  percent: 209\n  extra: 50"}
+{"text": "cleaning: 170% of the base price + 200 euros", "answer": "cleaning:\n  percent: 170\n  extra: 200"}
+{"text": "hearing aid: 219% of the base price", "answer": "hearing aid:\n  percent: 219\n  extra: 0"}
+{"text": "For a crown, you get 100 euros and 185% of the base price.", "answer": "crown:\n  percent: 185\n  extra: 100"}
+{"text": "hearing aid: 125% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 125\n  extra: 50"}
+{"text": "For a crown, you get 150 euros and 194% of the base price.", "answer": "crown:\n  percent: 194\n  extra: 150"}
+{"text": "hearing aid: 135% of the base price + 100 euros", "answer": "hearing aid:\n  percent: 135\n  extra: 100"}
+{"text": "crown: 268% of the base price + 200 euros", "answer": "crown:\n  percent: 268\n  extra: 200"}
+{"text": "crown: 355% of the base price", "answer": "crown:\n  percent: 355\n  extra: 0"}
+{"text": "hearing aid: 100 euros + 158% of the base price", "answer": "hearing aid:\n  percent: 158\n  extra: 100"}
+{"text": "crown: 100 euros + 306% of the base price", "answer": "crown:\n  percent: 306\n  extra: 100"}
+{"text": "hearing aid: 291% of the base price", "answer": "hearing aid:\n  percent: 291\n  extra: 0"}
+{"text": "hearing aid: 174% of the base price", "answer": "hearing aid:\n  percent: 174\n  extra: 0"}
+{"text": "For a cleaning, you get 50 euros and 281% of the base price.", "answer": "cleaning:\n  percent: 281\n  extra: 50"}
+{"text": "For a hearing aid, you get 50 euros and 157% of the base price.", "answer": "hearing aid:\n  percent: 157\n  extra: 50"}
+{"text": "hearing aid: 283% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 283\n  extra: 50"}
+{"text": "hearing aid: 355% of the base price", "answer": "hearing aid:\n  percent: 355\n  extra: 0"}
+{"text": "cleaning: 201% of the base price + 50 euros", "answer": "cleaning:\n  percent: 201\n  extra: 50"}
+{"text": "For a hearing aid, we give 229% of the base price.", "answer": "hearing aid:\n  percent: 229\n  extra: 0"}
+{"text": "cleaning: 396% of the base price + 100 euros", "answer": "cleaning:\n  percent: 396\n  extra: 100"}
+{"text": "crown: 125% of the base price", "answer": "crown:\n  percent: 125\n  extra: 0"}
+{"text": "crown: 307% of the base price", "answer": "crown:\n  percent: 307\n  extra: 0"}
+{"text": "crown: 172% of the base price", "answer": "crown:\n  percent: 172\n  extra: 0"}
+{"text": "hearing aid: 150 euros + 244% of the base price", "answer": "hearing aid:\n  percent: 244\n  extra: 150"}
+{"text": "cleaning: 261% of the base price + 200 euros", "answer": "cleaning:\n  percent: 261\n  extra: 200"}
+{"text": "For a cleaning, we give 233% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 233\n  extra: 100"}
+{"text": "crown: 110% of the base price + 150 euros", "answer": "crown:\n  percent: 110\n  extra: 150"}
+{"text": "For a cleaning, we give 240% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 240\n  extra: 200"}
+{"text": "hearing aid: 169% of the base price + 150 euros", "answer": "hearing aid:\n  percent: 169\n  extra: 150"}
+{"text": "For a cleaning, we give 166% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 166\n  extra: 50"}
+{"text": "hearing aid: 322% of the base price", "answer": "hearing aid:\n  percent: 322\n  extra: 0"}
+{"text": "For a hearing aid, we give 378% of the base price.", "answer": "hearing aid:\n  percent: 378\n  extra: 0"}
+{"text": "cleaning: 117% of the base price", "answer": "cleaning:\n  percent: 117\n  extra: 0"}
+{"text": "hearing aid: 133% of the base price + 200 euros", "answer": "hearing aid:\n  percent: 133\n  extra: 200"}
+{"text": "For a cleaning, you get 100 euros and 292% of the base price.", "answer": "cleaning:\n  percent: 292\n  extra: 100"}
+{"text": "For a crown, we give 318% of the base price and 150 euros more.", "answer": "crown:\n  percent: 318\n  extra: 150"}
+{"text": "crown: 348% of the base price", "answer": "crown:\n  percent: 348\n  extra: 0"}
+{"text": "For a hearing aid, you get 150 euros and 365% of the base price.", "answer": "hearing aid:\n  percent: 365\n  extra: 150"}
+{"text": "hearing aid: 50 euros + 157% of the base price", "answer": "hearing aid:\n  percent: 157\n  extra: 50"}
+{"text": "For a cleaning, we give 361% of the base price.", "answer": "cleaning:\n  percent: 361\n  extra: 0"}
+{"text": "For a cleaning, you get 50 euros and 223% of the base price.", "answer": "cleaning:\n  percent: 223\n  extra: 50"}
+{"text": "cleaning: 150 euros + 133% of the base price", "answer": "cleaning:\n  percent: 133\n  extra: 150"}
+{"text": "For a hearing aid, you get 50 euros and 395% of the base price.", "answer": "hearing aid:\n  percent: 395\n  extra: 50"}
+{"text": "For a hearing aid, we give 143% of the base price.", "answer": "hearing aid:\n  percent: 143\n  extra: 0"}
+{"text": "For a cleaning, we give 154% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 154\n  extra: 150"}
+{"text": "For a crown, we give 179% of the base price and 100 euros more.", "answer": "crown:\n  percent: 179\n  extra: 100"}
+{"text": "crown: 150 euros + 258% of the base price", "answer": "crown:\n  percent: 258\n  extra: 150"}
+{"text": "For a hearing aid, we give 369% of the base price.", "answer": "hearing aid:\n  percent: 369\n  extra: 0"}
+{"text": "For a crown, you get 50 euros and 327% of the base price.", "answer": "crown:\n  percent: 327\n  extra: 50"}
+{"text": "For a cleaning, we give 153% of the base price and 50 euros more.", "answer": "cleaning:\n  percent: 153\n  extra: 50"}
+{"text": "cleaning: 100 euros + 309% of the base price", "answer": "cleaning:\n  percent: 309\n  extra: 100"}
+{"text": "hearing aid: 50 euros + 288% of the base price", "answer": "hearing aid:\n  percent: 288\n  extra: 50"}
+{"text": "For a cleaning, you get 50 euros and 134% of the base price.", "answer": "cleaning:\n  percent: 134\n  extra: 50"}
+{"text": "For a hearing aid, you get 100 euros and 227% of the base price.", "answer": "hearing aid:\n  percent: 227\n  extra: 100"}
+{"text": "hearing aid: 386% of the base price + 50 euros", "answer": "hearing aid:\n  percent: 386\n  extra: 50"}
+{"text": "For a hearing aid, you get 200 euros and 130% of the base price.", "answer": "hearing aid:\n  percent: 130\n  extra: 200"}
+{"text": "For a cleaning, we give 103% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 103\n  extra: 100"}
+{"text": "cleaning: 50 euros + 122% of the base price", "answer": "cleaning:\n  percent: 122\n  extra: 50"}
+{"text": "For a crown, you get 200 euros and 358% of the base price.", "answer": "crown:\n  percent: 358\n  extra: 200"}
+{"text": "For a hearing aid, you get 150 euros and 234% of the base price.", "answer": "hearing aid:\n  percent: 234\n  extra: 150"}
+{"text": "cleaning: 232% of the base price + 50 euros", "answer": "cleaning:\n  percent: 232\n  extra: 50"}
+{"text": "For a hearing aid, we give 258% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 258\n  extra: 50"}
+{"text": "For a crown, we give 321% of the base price and 50 euros more.", "answer": "crown:\n  percent: 321\n  extra: 50"}
+{"text": "crown: 281% of the base price + 150 euros", "answer": "crown:\n  percent: 281\n  extra: 150"}
+{"text": "For a crown, you get 150 euros and 118% of the base price.", "answer": "crown:\n  percent: 118\n  extra: 150"}
+{"text": "For a hearing aid, you get 100 euros and 335% of the base price.", "answer": "hearing aid:\n  percent: 335\n  extra: 100"}
+{"text": "cleaning: 165% of the base price + 100 euros", "answer": "cleaning:\n  percent: 165\n  extra: 100"}
+{"text": "crown: 200 euros + 224% of the base price", "answer": "crown:\n  percent: 224\n  extra: 200"}
+{"text": "For a crown, we give 280% of the base price.", "answer": "crown:\n  percent: 280\n  extra: 0"}
+{"text": "For a cleaning, we give 382% of the base price and 200 euros more.", "answer": "cleaning:\n  percent: 382\n  extra: 200"}
+{"text": "cleaning: 374% of the base price + 100 euros", "answer": "cleaning:\n  percent: 374\n  extra: 100"}
+{"text": "crown: 295% of the base price + 100 euros", "answer": "crown:\n  percent: 295\n  extra: 100"}
+{"text": "crown: 227% of the base price + 150 euros", "answer": "crown:\n  percent: 227\n  extra: 150"}
+{"text": "For a crown, we give 183% of the base price and 150 euros more.", "answer": "crown:\n  percent: 183\n  extra: 150"}
+{"text": "For a hearing aid, we give 214% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 214\n  extra: 50"}
+{"text": "hearing aid: 145% of the base price", "answer": "hearing aid:\n  percent: 145\n  extra: 0"}
+{"text": "cleaning: 150 euros + 395% of the base price", "answer": "cleaning:\n  percent: 395\n  extra: 150"}
+{"text": "For a cleaning, you get 50 euros and 227% of the base price.", "answer": "cleaning:\n  percent: 227\n  extra: 50"}
+{"text": "For a hearing aid, we give 321% of the base price and 200 euros more.", "answer": "hearing aid:\n  percent: 321\n  extra: 200"}
+{"text": "cleaning: 129% of the base price + 50 euros", "answer": "cleaning:\n  percent: 129\n  extra: 50"}
+{"text": "hearing aid: 275% of the base price", "answer": "hearing aid:\n  percent: 275\n  extra: 0"}
+{"text": "For a cleaning, you get 150 euros and 342% of the base price.", "answer": "cleaning:\n  percent: 342\n  extra: 150"}
+{"text": "For a cleaning, we give 201% of the base price and 150 euros more.", "answer": "cleaning:\n  percent: 201\n  extra: 150"}
+{"text": "crown: 100 euros + 278% of the base price", "answer": "crown:\n  percent: 278\n  extra: 100"}
+{"text": "cleaning: 150 euros + 361% of the base price", "answer": "cleaning:\n  percent: 361\n  extra: 150"}
+{"text": "cleaning: 131% of the base price + 50 euros", "answer": "cleaning:\n  percent: 131\n  extra: 50"}
+{"text": "For a cleaning, we give 238% of the base price and 100 euros more.", "answer": "cleaning:\n  percent: 238\n  extra: 100"}
+{"text": "For a hearing aid, we give 139% of the base price and 50 euros more.", "answer": "hearing aid:\n  percent: 139\n  extra: 50"}
+{"text": "crown: 284% of the base price + 200 euros", "answer": "crown:\n  percent: 284\n  extra: 200"}
